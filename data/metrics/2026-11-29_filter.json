@@ -1,0 +1,15 @@
+{
+  "total_raw": 249,
+  "dup_title": 142,
+  "no_date": 0,
+  "too_old": 97,
+  "gate1_fail": 0,
+  "gate2_fail": 4,
+  "passed": 6,
+  "gate2_samples": [
+    "Tomra Systems ASA (ADRs) (US8899052042.SG) Seasonal returns chart - Yahoo Finance UK",
+    "Tomra presents new financial targets - aims for EBITA margin of 16-18 percent - www.marketscreener.c",
+    "Does Glencore (LSE:GLEN) Merit A Premium As Cash Flow Recovers? - Yahoo Finance",
+    "Washington DC’s bottle bill won’t move this year, expected back in 2027"
+  ]
+}
