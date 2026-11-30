@@ -1,0 +1,15 @@
+{
+  "total_raw": 252,
+  "dup_title": 132,
+  "no_date": 0,
+  "too_old": 105,
+  "gate1_fail": 0,
+  "gate2_fail": 4,
+  "passed": 11,
+  "gate2_samples": [
+    "eyeQ: Barclays, Nvidia, Glencore, ADP - Interactive Investor",
+    "Does Glencore (LSE:GLEN) Merit A Premium As Cash Flow Recovers? - Yahoo Finance",
+    "Veolia Environnement SA (VVDH.F) Seasonal returns chart - Yahoo Finance Australia",
+    "Washington DC’s bottle bill won’t move this year, expected back in 2027"
+  ]
+}

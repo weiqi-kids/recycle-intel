@@ -1,0 +1,220 @@
+{
+  "date": "2026-11-30",
+  "generated_at": "2026-11-30T20:45:03.281318Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "tomra-2026-11-30-001",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Weekly Recap: Tomra Feedstock review and medium-term targets - TradingView",
+      "companies": [
+        "tomra"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOWTgzRkk3UXA0cl85anFhVG1vNklzWmdkajdDT1ZWX3c5TGRXeW1OSXdKQTE0ZnJBLTNHQkZfQ2RZSzRQc0dWTlZuLVVseEZiY0JudkN5S1FDMjg4NDhWN1BkUkRUaDdIQkNEXzBFRnFuaE5SSzJnTUNYMVV1cVhMWWQ0SUgxLUFfWHpjSl9tSWpnQjY2M25WTmJFaUlEeGVfWEhvYk45aTJGYnIyS1V4Z3FzQ2dyTU41dlZCOTRR?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "glencore-2026-11-30-002",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Sponsored Q&A video: Glencore Technology targets copper in tailings - The Northern Miner",
+      "companies": [
+        "glencore"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPcHBfdDVMb0U0UURnMUxlQ1g3cUtiUy1Yd2pCSmlYM1ZxUU9nbGFoYlVuM05Edm5NanFlbzI4WkUzbm9ham1sT1JEVnNFYm9UcWl4allUbmZxWks0aXhPczZCa3dtSkc3bEcwbS1yTEh1bHd0Z09ZNDREM2Q2dzA5aW1EM1dna29ZaHJQNk0weUVBbWpEX3lpYThCaHV6b2c0dlpmLVJhVFQtcU9QdS14bFduTW15SUZwR3p0Z3h3?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "abtc-2026-11-30-005",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Fallen Angel or Distressed Trap? Decoding American Battery Technology via VPA - Investing.com",
+      "companies": [
+        "abtc"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOR0ZNa0Q2ZTQ3Szh5WFBtT0NuT18wcTQ3N0thSTViUzMzMl93UHpGQ0k2aFlKU2ppUmozYThvVVJBQjVjb1A0T2dSZzMtNzl1Mkdsb19uRkhsSXdZenA2X1djbnd5T3RsM003M1VTV2RQRVNleS1hc2I2Vm9Sb2c0MlNheTYxcUpTeUdDNnNqaTdSREU0WHA0UGNILUhCeVZUZFZUNDlJaEt2d1FLeHZDUmhqSE82M2V6d0t1UkJR?oc=5"
+    },
+    {
+      "rank": 4,
+      "event_id": "waste_connections-2026-11-30-003",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Here’s How Much You Would Have Made Owning Waste Connections Stock In The Last 20 Years - Benzinga",
+      "companies": [
+        "waste_connections"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPYjN1ZXVwZlBfZXNXcXhqS05mbzcxQlA3MERERjVsdXZoRkxKNDBYVXJac1JVd0hsRlA5WjJ4WDUyaDROTWxmY2t6Qk8yS2hWbTdaQnd4d2NqV1RZcU9FZllnMUdfSnhzbkNCTWVZSUNiQU9yTDQwdWhTV0h0RlBLT0RKTFlsek9YMFEwT1hPNVpLNXJibVlqMnJ0ZlBXM3B3cFU2RWt0eTZyaXBZTFBjMmE3aHlVZ081TVAyRWFHMlAzYmM?oc=5"
+    },
+    {
+      "rank": 5,
+      "event_id": "boliden-2026-11-30-004",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Boliden AB (publ) (BOLIN.MX) stock price, news, quote and history - Yahoo Finance UK",
+      "companies": [
+        "boliden"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1iSlM0dGpkV0dUQ090Nm5nUlhRNWR2V2dvU3JnMVZvdUplWmEtSGkteEw3SHlVRnZhRVlDREk1TDZ4N3BWSm1lV0xVeUE2NGFyTmtxMllBVlN6SEVVMlkwa1c5czI?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "earnings": {
+      "today": 3,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "industry_general": {
+      "today": 7,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 7,
+    "sentiment_distribution": {
+      "positive": 0,
+      "neutral": 7,
+      "negative": 0
+    },
+    "top_companies": [
+      {
+        "id": "tomra",
+        "count": 1
+      },
+      {
+        "id": "glencore",
+        "count": 1
+      },
+      {
+        "id": "waste_connections",
+        "count": 1
+      },
+      {
+        "id": "boliden",
+        "count": 1
+      },
+      {
+        "id": "abtc",
+        "count": 1
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "industry_general",
+        "count": 7
+      },
+      {
+        "id": "earnings",
+        "count": 3
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 252,
+    "dup_title": 132,
+    "too_old": 105,
+    "gate1_blocked": 0,
+    "gate2_blocked": 4,
+    "passed": 11,
+    "pass_rate": "9.2%",
+    "gate2_block_rate": "3.3%",
+    "gate2_samples": [
+      "eyeQ: Barclays, Nvidia, Glencore, ADP - Interactive Investor",
+      "Does Glencore (LSE:GLEN) Merit A Premium As Cash Flow Recovers? - Yahoo Finance",
+      "Veolia Environnement SA (VVDH.F) Seasonal returns chart - Yahoo Finance Australia",
+      "Washington DC’s bottle bill won’t move this year, expected back in 2027"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 7 則事件，焦點為陶朗、嘉能可、WCN相關動態：「Weekly Recap: Tomra Feedstock review and medium-term targ...」。主要關注主題為產業通用、財報，市場情緒中性。",
+    "signals": [
+      {
+        "text": "Weekly Recap: Tomra Feedstock review and medium-term targets - TradingView（財報、產業通用）",
+        "level": "yellow"
+      },
+      {
+        "text": "Sponsored Q&A video: Glencore Technology targets copper in tailings - The Nor...（財報、產業通用）",
+        "level": "yellow"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}
