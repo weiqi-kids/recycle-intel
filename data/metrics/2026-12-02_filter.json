@@ -1,0 +1,15 @@
+{
+  "total_raw": 246,
+  "dup_title": 125,
+  "no_date": 0,
+  "too_old": 95,
+  "gate1_fail": 0,
+  "gate2_fail": 4,
+  "passed": 22,
+  "gate2_samples": [
+    "Australia's Coronado jumps over 20% after rejecting report on Glencore debt talks - Reuters",
+    "Australia's Coronado jumps over 20% after rejecting report on Glencore debt talks - The Lufkin Daily",
+    "Australia's Coronado denies report of Glencore funding talks; says liquidity stable - The Lufkin Dai",
+    "SWANA’s tailored safety programs aim to move conversation beyond BLS data"
+  ]
+}
