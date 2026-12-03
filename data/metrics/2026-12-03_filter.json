@@ -1,0 +1,16 @@
+{
+  "total_raw": 228,
+  "dup_title": 107,
+  "no_date": 0,
+  "too_old": 81,
+  "gate1_fail": 0,
+  "gate2_fail": 8,
+  "passed": 32,
+  "gate2_samples": [
+    "Tomra Systems ASA (TMRA.F) Seasonal returns chart - Yahoo Finance UK",
+    "Tomra Systems ASA (TMR0.MU) Seasonal returns chart - Yahoo Finance UK",
+    "Tomra Systems ASA (ADRs) (US8899052042.SG) Seasonal returns chart - Yahoo Finance UK",
+    "Australia's Coronado jumps over 20% after rejecting report on Glencore debt talks - Reuters",
+    "Australia's Coronado jumps over 20% after rejecting report on Glencore debt talks - The Lufkin Daily"
+  ]
+}

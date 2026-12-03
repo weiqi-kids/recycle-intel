@@ -1,0 +1,207 @@
+{
+  "date": "2026-12-03",
+  "generated_at": "2026-12-03T09:44:27.359643Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "glencore-2026-12-03-001",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Albanese government approves Glencore-Yancoal Hunter Valley Operations expansion - The Coal Trader",
+      "companies": [
+        "glencore"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQWGNXbk12X1ZLdm96R2pZZU8yY3MxWDB4M1VvTTIxQmZ1OEkyTkV5cUt5eHBhZXRaU2U3d2gzYUNvd1NvbmlDNDVRUjdtRm9JYXNTME9HMmZHLUpwRk1zaHhpdE5IZjVsd3NfcnlYSk5rcHR5dzFiRkw3dlJKTHZLS2tRTzNBX2o5ZDIzOVVmQzRzQ2tySEJKdXkta0RldnBUdDYwUDU0OC04OEU?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "waste_connections-2026-12-03-003",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Waste Connections buys South Dakota recycler to tie up its Midwest network - Dealroom",
+      "companies": [
+        "waste_connections"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPRUV6c1VOU1phSDQ5eUVkRlNWZkdmNEh2c2IyTkR3WEpyNE03ZElNT21UTTFmYXFfNnZhbXBNdmxXemxjaFBIdUlYVnVoanpWTGZpakJNVFZIU1pIdHhaYlNlbGhGcGNQdVJubl9hUHFYX0h6SUdSbjh5SlBPdm45QzVjVnViUmQ3OHpJRVFEY3lEWXBGX25hdU1xWlZhbjNsU3N0UzRyVFhHeW5J?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "veolia-2026-12-03-006",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Veolia Environnement Unveils Flagship Solvent Regeneration Facility in Taiwan - www.marketscreener.com",
+      "companies": [
+        "veolia"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQWE5lQ1k4a0MwRU9WSTNhbktSZFVmbFJxQjI1X0dVNE8tVWZacVhUUVJZTWFGeW04Qld3UUV5cHVwbW56cFRxb2xhX2NSRmFOYTk4dkQ4Z2hUeUJIY3U3LU5QMXlfOGN6T0JFV1B5bnJoQlEtbGlDdmpaRnpLaFM1MU5fTjYwWHZaSnNuOG01OVJMbkZ1TVNCOEx1cTZSYzBxZXpkZkplRmh3X3V6SEY4WjhYUDRfbWtUZzhWbGx6a2ZDTlhLRmlDNWhn?oc=5"
+    },
+    {
+      "rank": 4,
+      "event_id": "unknown-2026-12-03-002",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Australia approves major coal mine extension to operate until 2045 - MiningMX",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPYWFWTUNWb195dTA4blJLVU1iaXl4amRiTFpmNkFZQ0t1bE9CaTJhcmZVOUJGNl9PTFlHcXF2bFp5MkRhQW9oa2l6RUhQbERqcnlnaU5xN2ZUU1hHWFVucHNRa2hzTXRIeFI2QXh5dUhJbzc1ZkZEa3dBam5oRF9PM0xodkNESEV5cWdsZ2JnVnk4Zw?oc=5"
+    },
+    {
+      "rank": 5,
+      "event_id": "unknown-2026-12-03-004",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "One battery can spark a fire: SLO County waste officials warn of costly dangers - KSBY News",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOdG5rQlpkU0VPRkpsbEZzQ0FyNDRPLTY5aGgzcUF5ckk1a2JWSlNZbTR5Z1lEdDZMSC1WZkxhU2lSTGRoM0VGc0haUWduaHVsTVVTd2JVUV9vNmFOZW5rZS03eXc5NlRtUHdJQXdHcURNTUk0engyUkFvQ0l2TVFTSmpYYW5GTkdoZE9NQXA1T01INk5rOF91cTNrRHoxbGswQ0JScVVjNUl3R1BoUnhpX2gwZ0ZIZw?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "earnings": {
+      "today": 3,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "industry_general": {
+      "today": 4,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 6,
+    "sentiment_distribution": {
+      "positive": 0,
+      "neutral": 6,
+      "negative": 0
+    },
+    "top_companies": [
+      {
+        "id": "veolia",
+        "count": 2
+      },
+      {
+        "id": "glencore",
+        "count": 1
+      },
+      {
+        "id": "waste_connections",
+        "count": 1
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "industry_general",
+        "count": 4
+      },
+      {
+        "id": "earnings",
+        "count": 3
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 228,
+    "dup_title": 107,
+    "too_old": 81,
+    "gate1_blocked": 0,
+    "gate2_blocked": 8,
+    "passed": 32,
+    "pass_rate": "26.4%",
+    "gate2_block_rate": "6.6%",
+    "gate2_samples": [
+      "Tomra Systems ASA (TMRA.F) Seasonal returns chart - Yahoo Finance UK",
+      "Tomra Systems ASA (TMR0.MU) Seasonal returns chart - Yahoo Finance UK",
+      "Tomra Systems ASA (ADRs) (US8899052042.SG) Seasonal returns chart - Yahoo Finance UK",
+      "Australia's Coronado jumps over 20% after rejecting report on Glencore debt talks - Reuters",
+      "Australia's Coronado jumps over 20% after rejecting report on Glencore debt talks - The Lufkin Daily"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 6 則事件，焦點為威立雅、嘉能可、WCN相關動態：「Albanese government approves Glencore-Yancoal Hunter Vall...」。主要關注主題為產業通用、財報，市場情緒中性。",
+    "signals": [
+      {
+        "text": "Albanese government approves Glencore-Yancoal Hunter Valley Operations expans...（財報）",
+        "level": "yellow"
+      },
+      {
+        "text": "Waste Connections buys South Dakota recycler to tie up its Midwest network - ...（財報、產業通用）",
+        "level": "yellow"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}
