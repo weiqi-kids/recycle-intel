@@ -1,0 +1,136 @@
+{
+  "date": "2026-12-04",
+  "date_range": {
+    "start": "2026-11-28",
+    "end": "2026-12-04"
+  },
+  "generated_at": "2026-12-04T16:37:06.801089Z",
+  "highlights": [
+    {
+      "rank": 1,
+      "type": "top_event",
+      "event_id": "republic-2026-12-03-018",
+      "date": "2026-12-03",
+      "title": "Los Angeles approves $5B commercial waste contracts for ‘RecycLA 2.0’",
+      "importance_score": 0.95
+    }
+  ],
+  "anomalies_7d": [],
+  "topic_7d_summary": {
+    "industry_general": {
+      "this_week": 20,
+      "last_week": 45,
+      "week_over_week_change": "-56%",
+      "sentiment_this_week": 0.0
+    },
+    "earnings": {
+      "this_week": 17,
+      "last_week": 29,
+      "week_over_week_change": "-41%",
+      "sentiment_this_week": 0.0
+    },
+    "circular_economy_policy": {
+      "this_week": 1,
+      "last_week": 3,
+      "week_over_week_change": "-67%",
+      "sentiment_this_week": 0.0
+    }
+  },
+  "company_7d_summary": {
+    "tomra": {
+      "event_count": 2,
+      "sentiment_avg": 0.0,
+      "rank": 3
+    },
+    "glencore": {
+      "event_count": 13,
+      "sentiment_avg": 0.0,
+      "rank": 1
+    },
+    "waste_connections": {
+      "event_count": 3,
+      "sentiment_avg": 0.0,
+      "rank": 2
+    },
+    "boliden": {
+      "event_count": 1,
+      "sentiment_avg": 0.0,
+      "rank": 6
+    },
+    "abtc": {
+      "event_count": 1,
+      "sentiment_avg": 0.0,
+      "rank": 7
+    },
+    "veolia": {
+      "event_count": 2,
+      "sentiment_avg": 0.0,
+      "rank": 4
+    },
+    "sims": {
+      "event_count": 2,
+      "sentiment_avg": 0.0,
+      "rank": 5
+    }
+  },
+  "comparisons": {
+    "vs_last_week": {
+      "event_count": {
+        "this": 92,
+        "last": 87,
+        "change_pct": 5.7
+      }
+    }
+  },
+  "daily_breakdown": [
+    {
+      "date": "2026-11-28",
+      "event_count": 3,
+      "sentiment_avg": 0.0
+    },
+    {
+      "date": "2026-11-29",
+      "event_count": 4,
+      "sentiment_avg": 0.0
+    },
+    {
+      "date": "2026-11-30",
+      "event_count": 14,
+      "sentiment_avg": 0.04
+    },
+    {
+      "date": "2026-12-01",
+      "event_count": 18,
+      "sentiment_avg": 0.0
+    },
+    {
+      "date": "2026-12-02",
+      "event_count": 24,
+      "sentiment_avg": 0.0
+    },
+    {
+      "date": "2026-12-03",
+      "event_count": 20,
+      "sentiment_avg": 0.07
+    },
+    {
+      "date": "2026-12-04",
+      "event_count": 9,
+      "sentiment_avg": 0.0
+    }
+  ],
+  "llm_analysis": {
+    "summary": "本週（2026-11-28 ~ 2026-12-04）共 92 則事件，重點為「Los Angeles approves $5B commercial waste contr...」。產業通用、財報、循環經濟政策為本週焦點話題。",
+    "watchlist": [
+      {
+        "company": "嘉能可",
+        "reason": "本週出現 13 則相關事件，為高關注企業，動態頻繁。"
+      },
+      {
+        "company": "WCN",
+        "reason": "本週出現 3 則相關事件，為高關注企業，動態頻繁。"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}
