@@ -1,0 +1,16 @@
+{
+  "total_raw": 256,
+  "dup_title": 147,
+  "no_date": 0,
+  "too_old": 87,
+  "gate1_fail": 1,
+  "gate2_fail": 6,
+  "passed": 15,
+  "gate2_samples": [
+    "Tomra Systems ASA (TMR0.MU) Seasonal returns chart - Yahoo Finance UK",
+    "Australia's Coronado jumps over 20% after rejecting report on Glencore debt talks - Reuters",
+    "FTSE Veolia Environnement Index (SSVIE.FGI) Seasonal returns chart - Yahoo Finance - Yahoo Finance S",
+    "Veolia Environnement SA (VVD.MU) Seasonal returns chart - Yahoo Finance UK",
+    "Sims (ASX:SGM): Data Centre Hardware Services Gain a Larger Role in the Business - Kalkine"
+  ]
+}

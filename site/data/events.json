@@ -1,5 +1,25 @@
 [
   {
+    "id": "unknown-2026-12-05-001",
+    "date": "2026-12-05",
+    "companies": [],
+    "topics": [
+      "circular_economy_policy",
+      "earnings",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Oman’s recycling rate rises to 46%, with 90 factories driving circular economy - Times of Oman",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxQVUY3WUQ1Y05LREZqQnMzRFU5RGstMVN1QWhLaFBqTHV1dTI4ak5GbDN0Y0gtUy1ISG96SFdzWEJabXFIS2JWcVdVU2cxbURDWG94ZzU2alduLWQ1ZEpjWVc3R29kaGlIQmFoejczdX",
+    "sources": [
+      {
+        "name": "google_news_recycling",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQVUY3WUQ1Y05LREZqQnMzRFU5RGstMVN1QWhLaFBqTHV1dTI4ak5GbDN0Y0gtUy1ISG96SFdzWEJabXFIS2JWcVdVU2cxbURDWG94ZzU2alduLWQ1ZEpjWVc3R29kaGlIQmFoejczdXVDTTZoR0NVNTBNMDVIOWtuQlI1amJGYWNvZmhTYUs2am9tMnpQUnR1YVh0T3FWV0dEYTJIbTRjenNQbENyWU8xUzRtamo?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
     "id": "glencore-2026-12-04-001",
     "date": "2026-12-04",
     "companies": [
@@ -175,6 +195,80 @@
       {
         "name": "sims",
         "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQdDNkNFFmT3JyUUpmcVVWUUdzemRfZTNaWmNFOTFCZnBKN3NxcDdYTU1vajNZb2RKM192cHlkTG1VbUZGeUN5SUxnRGRwSzBlRlh4Tk9NTDB1X09ycDR3RWlubW9NVjVCSzVfa3hROEJHR3N4Q21hZWFPOHFBdnpOemtXQzQzV0RzZlpILTYxUC15cHczVlRhRE9zZV82cE5LeFFVbg?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "sims-2026-12-04-010",
+    "date": "2026-12-04",
+    "companies": [
+      "sims"
+    ],
+    "topics": [
+      "guidance",
+      "industry_general"
+    ],
+    "impact": "positive",
+    "title": "Sims Limited Highlights Strong FY26 Performance and FY27 Outlook at 2026 AGM",
+    "summary": "<p>Sims Limited held its 2026 Annual General Meeting on 20 November 2026, highlighting strong FY26 performance, an updated first-half FY27 outlook, continued growth in Sims Lifecycle Services and the ",
+    "sources": []
+  },
+  {
+    "id": "waste_connections-2026-12-04-011",
+    "date": "2026-12-04",
+    "companies": [
+      "waste_connections"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Waste Connections Inc (UI51.DU) Seasonal returns chart - Yahoo Finance UK",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZkFVX3lxTFBRLUw0R0dkOENlZlNzXzBzcldrWGFpc0k0X2lQWmduVFlkSkZ5MDdHS1ZSbjlMT2RBUFFWTFNsOTNfZVlnT2RCOUNCRUxKUW1jMVQybXA3RUk1RUtyTFpmeDliVDM0dw?oc=5\" targe",
+    "sources": [
+      {
+        "name": "waste_connections",
+        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBRLUw0R0dkOENlZlNzXzBzcldrWGFpc0k0X2lQWmduVFlkSkZ5MDdHS1ZSbjlMT2RBUFFWTFNsOTNfZVlnT2RCOUNCRUxKUW1jMVQybXA3RUk1RUtyTFpmeDliVDM0dw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "waste_mgmt-2026-12-04-012",
+    "date": "2026-12-04",
+    "companies": [
+      "waste_mgmt",
+      "republic"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Philadelphia City Council votes to end Reworld disposal contract",
+    "summary": "<p>The council unanimously voted to approve four-year waste disposal contracts that would send waste to WM and Republic Services landfills, but not Reworld&#39;s waste-to-energy facility.</p>",
+    "sources": [
+      {
+        "name": "waste_dive",
+        "url": "https://www.wastedive.com/news/philadelphia-disposal-contracts-reworld-chester-waste-to-energy-incinerator/876416/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-04-013",
+    "date": "2026-12-04",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Waste and recycling M&A deals in November 2026",
+    "summary": "<figure><div><img src=\"https://imgproxy.divecdn.com/jTOvC7QNfNyEO2iEAsYN0ZnxYg86gR8sC50__ARp1ZU/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9JTUdfMDY2Ml9yc3ouanBn.webp\"/></div></",
+    "sources": [
+      {
+        "name": "waste_dive",
+        "url": "https://www.wastedive.com/news/waste-recycling-mergers-and-acquisitions-deals-november-2026-recap/876419/",
         "type": "rss"
       }
     ]
@@ -577,6 +671,87 @@
       {
         "name": "google_news_recycling",
         "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNaVNQc19XOGtfRURCd2pnUzBaVkpNTm43UTJZemF1MDJXZklZT0l6WUlzV1V0dWtHeXI3VHd0NWhYdnkyRGdRa3VQNmZIYTNPNVNYSUxhMzVVYy1MV3R3SFducTlEOXQyT0U1WVMtRzdZTVhFNVJCSHRlODRCNWlhTFJRaGN4UDhzVzRkRmFEcmhWdDFDMWdDdW1TV1c4Rko2OTlJdkl0TDktdnE3SnlzZm9pcW5KempOVV9UYkdUZmJuQ1FndXUtaEVnWHFKS0E0cndjbm0xT2tmUElZX1E?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "glencore-2026-12-03-021",
+    "date": "2026-12-03",
+    "companies": [
+      "glencore"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Diana lands Glencore charter for Newcastlemax - Seatrade Maritime News",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMikgFBVV95cUxPTUpDNEpZNHU4NTBMb05rZmMtdWhCdExqcmV1bXVmZDltOGxDZTVSZHBPZld3R2pBaVZvcTlkMTZSS2FCc2RYdGhsRmNIbWg3bEpVbndOenAtSkFjcG41NDNPTE5nNFJKc3Z2cmRPan",
+    "sources": [
+      {
+        "name": "glencore",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPTUpDNEpZNHU4NTBMb05rZmMtdWhCdExqcmV1bXVmZDltOGxDZTVSZHBPZld3R2pBaVZvcTlkMTZSS2FCc2RYdGhsRmNIbWg3bEpVbndOenAtSkFjcG41NDNPTE5nNFJKc3Z2cmRPanRubFJpRWx0UkJZZWFQcnp4MVJ5OVUtN1o3TWxFQ2dOQ1ZiQQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "veolia-2026-12-03-022",
+    "date": "2026-12-03",
+    "companies": [
+      "veolia"
+    ],
+    "topics": [
+      "earnings",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Veolia Environnement: Information relating to the total number of voting rights forming the share capital - Yahoo! Finance Canada",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMinAFBVV95cUxQbk9FQ1lyUmVwVUtqVUdpN2Y2eHdpclZqaHNIT2NHeUwwaXRGYS1uSDJhekVsWktHSl84V1BjZVI1bHlFTnhKdDlBQTAyYmNIM0RQTi1ZZ19sMzVVaFFzQ3E1SUlPc1pSY19FSDNnVl",
+    "sources": [
+      {
+        "name": "veolia",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQbk9FQ1lyUmVwVUtqVUdpN2Y2eHdpclZqaHNIT2NHeUwwaXRGYS1uSDJhekVsWktHSl84V1BjZVI1bHlFTnhKdDlBQTAyYmNIM0RQTi1ZZ19sMzVVaFFzQ3E1SUlPc1pSY19FSDNnVlJxTEVRcUhYUzRUYVo2ZjNSQ1h2Sm9mbm1GSFhKb3UxeWZFbHdIZjk3RloyN2I?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "veolia-2026-12-03-023",
+    "date": "2026-12-03",
+    "companies": [
+      "veolia"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Veolia Environnement SA (VVD.F) Seasonal returns chart - Yahoo Finance Australia",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiY0FVX3lxTFA3dkhiRFB5WXhOdWUwMkR1cjBDbUpkcTdYRlZON21vTjQybWt5bTRyTF9kd3VEV3pMVENIR2ZKY0hRc1E0NU82TjVuUVd5Ukd1TnBDRGVrY0txZkxEdjZWVVdZdw?oc=5\" target=\"_",
+    "sources": [
+      {
+        "name": "veolia",
+        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFA3dkhiRFB5WXhOdWUwMkR1cjBDbUpkcTdYRlZON21vTjQybWt5bTRyTF9kd3VEV3pMVENIR2ZKY0hRc1E0NU82TjVuUVd5Ukd1TnBDRGVrY0txZkxEdjZWVVdZdw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "aurubis-2026-12-03-024",
+    "date": "2026-12-03",
+    "companies": [
+      "aurubis"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Aurubis Hamburg Copper Smelter Shutdown: 50-Day Maintenance in Mid-2027 - News and Statistics - IndexBox",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMipgFBVV95cUxPSFlOcnhZYjR2aEp2UFBTUXl5UElDQVlobHVpNzNnWTYzQjBheTFPYUh1VmIwaHZkSXl3UGZ5ekEweGtqX3JLSUhhTE9EZzlicG16U0NLU0w4YUJsZHNPMFl1d2l6cDJxM1k2WGRrc0",
+    "sources": [
+      {
+        "name": "aurubis",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPSFlOcnhZYjR2aEp2UFBTUXl5UElDQVlobHVpNzNnWTYzQjBheTFPYUh1VmIwaHZkSXl3UGZ5ekEweGtqX3JLSUhhTE9EZzlicG16U0NLU0w4YUJsZHNPMFl1d2l6cDJxM1k2WGRrc0dLTTJEX3JDZDhHeDRPMW9qbFdmdndkS0FBdWtRRUtmOTBZNlY1QXJSX0dsQWNnTGhCRjNjNXpn?oc=5",
         "type": "rss"
       }
     ]
@@ -1064,6 +1239,86 @@
     ]
   },
   {
+    "id": "veolia-2026-12-02-025",
+    "date": "2026-12-02",
+    "companies": [
+      "veolia"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Veolia Environnement SA (VVD.MU) stock price, news, quote and history - Yahoo Finance UK",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiY0FVX3lxTE1VdENFS1NuYzYyYlM2aFhTRzVFejN6SmJ4SkE2b01KZUVodmpRTlJybXA4TWZ3b1lrdmlCWjdJY2JadERJd0tFdXRRa2JYVzdRNEtvNXo2eG5Vd3Bwc0xWazNmTQ?oc=5\" target=\"_",
+    "sources": [
+      {
+        "name": "veolia",
+        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1VdENFS1NuYzYyYlM2aFhTRzVFejN6SmJ4SkE2b01KZUVodmpRTlJybXA4TWZ3b1lrdmlCWjdJY2JadERJd0tFdXRRa2JYVzdRNEtvNXo2eG5Vd3Bwc0xWazNmTQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "boliden-2026-12-02-026",
+    "date": "2026-12-02",
+    "companies": [
+      "boliden"
+    ],
+    "topics": [
+      "ewaste",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "How Boliden’s Rönnskär Smelter Turns Ore and E-Waste Into Metal - Discovery Alert",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMigwFBVV95cUxOckc1M3lPbXlLZGR5QWZfUTRiVU5lUXdSTzhaYjVDZnBhUWNrX0RYRFM5T0pzNHh3Y3VzYVQyVUdsQjFCLVNtc29PX09BSUJNa0h0U09OZmd0OWhjRFdma3J2enJIdmMzeFhLNlFPYW",
+    "sources": [
+      {
+        "name": "boliden",
+        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOckc1M3lPbXlLZGR5QWZfUTRiVU5lUXdSTzhaYjVDZnBhUWNrX0RYRFM5T0pzNHh3Y3VzYVQyVUdsQjFCLVNtc29PX09BSUJNa0h0U09OZmd0OWhjRFdma3J2enJIdmMzeFhLNlFPYWkwcWlFWXZzLTJJeXUxQXA1TVhobw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "boliden-2026-12-02-027",
+    "date": "2026-12-02",
+    "companies": [
+      "boliden"
+    ],
+    "topics": [
+      "earnings",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Boliden AB (publ) (BOL.ST) stock price, news, quote and history - Yahoo Finance Singapore",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiVEFVX3lxTFBCSUE0Q2hGdXhBS3dEOUJEc1Q1UDcxTmFXdXMtQnVMTXJMU2REa2E2d3JCb0Nkc1BWQjBWVnNxRDBTOW1oaUxUOTljQlpkVlMtZk8ybg?oc=5\" target=\"_blank\">Boliden AB (p",
+    "sources": [
+      {
+        "name": "boliden",
+        "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBCSUE0Q2hGdXhBS3dEOUJEc1Q1UDcxTmFXdXMtQnVMTXJMU2REa2E2d3JCb0Nkc1BWQjBWVnNxRDBTOW1oaUxUOTljQlpkVlMtZk8ybg?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-02-028",
+    "date": "2026-12-02",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Trump signs permitting law praised by waste and recycling industry",
+    "summary": "<figure><div><img src=\"https://imgproxy.divecdn.com/Kzrl5nuRh3pXXDrmycPzi9LgcMJhglP9tevfTz51YxI/g:nowe:0:0/c:3100:1751/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMz",
+    "sources": [
+      {
+        "name": "waste_dive",
+        "url": "https://www.wastedive.com/news/waste-recycling-industry-endorse-baaja-permitting-bill-passage/876120/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
     "id": "tomra-2026-12-01-001",
     "date": "2026-12-01",
     "companies": [
@@ -1425,6 +1680,27 @@
     ]
   },
   {
+    "id": "glencore-2026-12-01-019",
+    "date": "2026-12-01",
+    "companies": [
+      "glencore"
+    ],
+    "topics": [
+      "earnings",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Why Did Glencore (LSE:GLEN) Shares Climb Today? - Yahoo Finance",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMilAFBVV95cUxON29ROVFuSUxueVFiSDZHMzdoSHdGQ1E2NkxqblFSZFVFSU5lX09pNXVSYjBEUG9ubXBSOHh1a2E3VUJGVG00eWoyV25jNmNpZFVEOG9vUGZGeFpqZ1pvZDQ3LVFTanlLUWVaWmpwUW",
+    "sources": [
+      {
+        "name": "glencore",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxON29ROVFuSUxueVFiSDZHMzdoSHdGQ1E2NkxqblFSZFVFSU5lX09pNXVSYjBEUG9ubXBSOHh1a2E3VUJGVG00eWoyV25jNmNpZFVEOG9vUGZGeFpqZ1pvZDQ3LVFTanlLUWVaWmpwUWk2QWlhYVV5TUxPNUhxb2RwY3dOVExRVGlqVi1QTXhsRGNJRmst?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
     "id": "tomra-2026-11-30-001",
     "date": "2026-11-30",
     "companies": [
@@ -1768,6 +2044,26 @@
       {
         "name": "tomra",
         "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNaUVELXotd3BkcHBNN3ZJWDVhNmdDRWJYX2t3bDdzZDYwYUQ0MEVyRmczLXliYm5GWFhreUZLLUVIT1hZaklxLTNpSGZaZ2RESmFYb1RRbTJ2a0JTRDBjdDZnbUxUTzM0MUlWS0l4Qk9RM1djV21GU2FLQk50YW9TckxFaw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-11-29-005",
+    "date": "2026-11-29",
+    "companies": [],
+    "topics": [
+      "battery_recycling",
+      "earnings",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Black mass to end China sourcing dependence; EV battery recycling to boost India's critical minerals suppl - The Economic Times",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiiwJBVV95cUxPc1ItZDlYR3NsNVAxcEhNWDBxS1R3NXR5bEhRX0w0WVpRdURjLUlzNy05TXExOEJqYlVHV0tQb0VPNVE2WHFhV0J6b3pCMHZDcnpfYjI0T0VwcjNaaVFmZGo3R1RZMjVJdlJ0bHFRcC",
+    "sources": [
+      {
+        "name": "google_news_battery_recycling",
+        "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPc1ItZDlYR3NsNVAxcEhNWDBxS1R3NXR5bEhRX0w0WVpRdURjLUlzNy05TXExOEJqYlVHV0tQb0VPNVE2WHFhV0J6b3pCMHZDcnpfYjI0T0VwcjNaaVFmZGo3R1RZMjVJdlJ0bHFRcC1jU3FUM0JZU3A5SlBjLVpZTldTVmtjSXZkUFdIMlI5Y0xIY0p0QzE1UW5XYlJFQXhuOGJwbnI2SFhOTTNvTGtScndwSHJ1WFVRUDZUVDJXWGRqYzlYS29FaF9QY2wybnpYUlhtTE1FUGZkYVpOeWZnZUNmeGlQMkVGUU9MWlFKQnNlZzF5dV92Sl9ISHVhVDhoUzhOc21qcldLUE3SAZACQVVfeXFMT3FfcWNmRkZCVVkyX0ZnWDRnYXJzVW5wNXMyWVJDNTBUQWFYQmp2cjc3UTQ3NkNLVHg2WDB2T19iRnVfSTMyVnhiSVFEbFo5U3c0SzNqUTM2Vy1leDE1UGt5WUlqSVEzU0VvTXRKV1EwVGd4cmlUYjBTVHRmODA5T0NQYUp3YmVaU0J0V05sWjgyc2RhNEY2cjRUOUhWREdkR3lzMmQyQ1V2NnFLWjZxeGZiOUVHYm5vNFI3Z3BrNGhodVc0N25JcUcxM01fUWRTQzhrN3dvejFOT1h2ZUNybFpyOVdQVEhmTUlGd3ltenk1QUVvR0ZCNFVVZnlHSWdJek9uZTFJN2lEQUlwdU9nN0k?oc=5",
         "type": "rss"
       }
     ]
