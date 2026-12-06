@@ -1,0 +1,13 @@
+{
+  "total_raw": 179,
+  "dup_title": 114,
+  "no_date": 0,
+  "too_old": 56,
+  "gate1_fail": 1,
+  "gate2_fail": 2,
+  "passed": 6,
+  "gate2_samples": [
+    "FTSE Veolia Environnement Index (SSVIE.FGI) Seasonal returns chart - Yahoo Finance - Yahoo Finance S",
+    "SWANA’s tailored safety programs aim to move conversation beyond BLS data"
+  ]
+}

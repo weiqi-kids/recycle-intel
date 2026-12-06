@@ -20,6 +20,45 @@
     ]
   },
   {
+    "id": "veolia-2026-12-05-002",
+    "date": "2026-12-05",
+    "companies": [
+      "veolia"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Veolia Environnement SA (VVD.F) Seasonal Returns Chart - Yahoo Finance - Yahoo! Finance Canada",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiY0FVX3lxTE9BSldyLUhnNGhXX0FqZEhLUjRPRHdRU2tRSkpfZGFZRGhMMGh5NUhvU3NiUDVpbUNRdVg4ZHN6anVEbExxRHQ1XzRxc3FOM2JQSXNQNktCZVFLYUQzZEdUMndCQQ?oc=5\" target=\"_",
+    "sources": [
+      {
+        "name": "veolia",
+        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9BSldyLUhnNGhXX0FqZEhLUjRPRHdRU2tRSkpfZGFZRGhMMGh5NUhvU3NiUDVpbUNRdVg4ZHN6anVEbExxRHQ1XzRxc3FOM2JQSXNQNktCZVFLYUQzZEdUMndCQQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-05-003",
+    "date": "2026-12-05",
+    "companies": [],
+    "topics": [
+      "circular_economy_policy",
+      "industry_general"
+    ],
+    "impact": "negative",
+    "title": "Oman now recycles 46% of its waste as circular economy expands - Muscat Daily",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxPUlB5UTZtcGVUMUxkMUVuTXp5ZG5XWmpHYm16XzlWb1RnMjhsNVFSWTFQdWhJcjdFZUtQZzdxejg3bzlGZkpCMms2SUM5cHZmWmtNMzFoQ0ppR0FvZ3R1eXdrSmxKWjVCNjh3XzAzV1",
+    "sources": [
+      {
+        "name": "google_news_recycling",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPUlB5UTZtcGVUMUxkMUVuTXp5ZG5XWmpHYm16XzlWb1RnMjhsNVFSWTFQdWhJcjdFZUtQZzdxejg3bzlGZkpCMms2SUM5cHZmWmtNMzFoQ0ppR0FvZ3R1eXdrSmxKWjVCNjh3XzAzV1RWMTVNNURVVWZ1Z0lORENucWFtZjd3X3g0UmdjZ3Fwb0drVVVSbTdvZ3dyd1hYc2lJRHFj?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
     "id": "glencore-2026-12-04-001",
     "date": "2026-12-04",
     "companies": [
@@ -269,6 +308,47 @@
       {
         "name": "waste_dive",
         "url": "https://www.wastedive.com/news/waste-recycling-mergers-and-acquisitions-deals-november-2026-recap/876419/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "abtc-2026-12-04-014",
+    "date": "2026-12-04",
+    "companies": [
+      "abtc"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "American Battery Technology Company (ABAT) stock price, news, quote and history - Yahoo Finance Singapore",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiUkFVX3lxTE9ScWNVUUJYZlJvYmVEbm9jaTVqTkUyWjB5VXJuZFJWaWM1MVV5OFFYNE0zdS10YVR6bk90S2hVUmY3NXRmNTdkVzMtZFZOWlZNdVE?oc=5\" target=\"_blank\">American Battery",
+    "sources": [
+      {
+        "name": "abtc",
+        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9ScWNVUUJYZlJvYmVEbm9jaTVqTkUyWjB5VXJuZFJWaWM1MVV5OFFYNE0zdS10YVR6bk90S2hVUmY3NXRmNTdkVzMtZFZOWlZNdVE?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "abtc-2026-12-04-015",
+    "date": "2026-12-04",
+    "companies": [
+      "abtc"
+    ],
+    "topics": [
+      "earnings",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "American Battery Technology (ABAT) Stock Could Be Overvalued As Sales Face The Test - Webull",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiWEFVX3lxTE9jSElVU2s1WjlSMUM5NkwxUl9hMEliUi1LdmJYZzNUTzVjemtndkNVYnpSNXhHUHB3blh5MDM4Q25zdzlVQjJza1ZEQmpEV3dnME9sT0t5Z0I?oc=5\" target=\"_blank\">American",
+    "sources": [
+      {
+        "name": "abtc",
+        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9jSElVU2s1WjlSMUM5NkwxUl9hMEliUi1LdmJYZzNUTzVjemtndkNVYnpSNXhHUHB3blh5MDM4Q25zdzlVQjJza1ZEQmpEV3dnME9sT0t5Z0I?oc=5",
         "type": "rss"
       }
     ]
@@ -752,6 +832,46 @@
       {
         "name": "aurubis",
         "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPSFlOcnhZYjR2aEp2UFBTUXl5UElDQVlobHVpNzNnWTYzQjBheTFPYUh1VmIwaHZkSXl3UGZ5ekEweGtqX3JLSUhhTE9EZzlicG16U0NLU0w4YUJsZHNPMFl1d2l6cDJxM1k2WGRrc0dLTTJEX3JDZDhHeDRPMW9qbFdmdndkS0FBdWtRRUtmOTBZNlY1QXJSX0dsQWNnTGhCRjNjNXpn?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "veolia-2026-12-03-025",
+    "date": "2026-12-03",
+    "companies": [
+      "veolia"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "Veolia and SCI Pharmtech launch solvent regeneration facility in Taiwan - chemengonline.com",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxPdFFNMXV5TVlPS0R6ODItRVU1eE5uUm8xVjhzU0toQ0RWTkEwcUlkVUFiQ0xzZzNHR3dBbVV4QTY0VUtIa1p1MEtDbzg5WC12Y3o4VmJFd1VVZFZuREtxbll1aG96ZlRtSXNodDZwYk",
+    "sources": [
+      {
+        "name": "veolia",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPdFFNMXV5TVlPS0R6ODItRVU1eE5uUm8xVjhzU0toQ0RWTkEwcUlkVUFiQ0xzZzNHR3dBbVV4QTY0VUtIa1p1MEtDbzg5WC12Y3o4VmJFd1VVZFZuREtxbll1aG96ZlRtSXNodDZwYk5rdGNIOXIyckZ4Y1pKYU9uT25zLWM0YWxhNW03b3liX1dYNHNvZUU5VDc0bmRXNnlVSHhVZENNbWRyUmxFVHpoNW8wOXE?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "waste_mgmt-2026-12-03-026",
+    "date": "2026-12-03",
+    "companies": [
+      "waste_mgmt"
+    ],
+    "topics": [
+      "circular_economy_policy",
+      "earnings",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "𝐊𝐞𝐧𝐲𝐚 𝐭𝐨 𝐭𝐮𝐫𝐧 𝐰𝐚𝐬𝐭𝐞 𝐢𝐧𝐭𝐨 𝐰𝐞𝐚𝐥𝐭𝐡 𝐭𝐡𝐫𝐨𝐮𝐠𝐡 𝐧𝐞𝐰 𝐜𝐢𝐫𝐜𝐮𝐥𝐚𝐫 𝐞𝐜𝐨𝐧𝐨𝐦𝐲 𝐬𝐭𝐮𝐝𝐲\n\nThe government is stepping up efforts to transform waste management into an economic opportunity through a new study aimed at strengthening recycling, promoting green enterprises and creating jobs while addressing growing urban waste challenges.\n\nEnvironment, Climate Change and Forestry Cabinet Secretary Dr Deborah Mlongo Barasa officially launched the Municipal Solid Waste and Circularity Study in Nairobi, describing it as a critical roadmap for shifting Kenya from conventional waste disposal to a circular economy.\n\nThe study, implemented by the Kenya Climate Innovation Center (KCIC) through the IKEA-funded SWIFT Programme in partnership with the Kenya Industrial Research and Development Institute (KIRDI), examines waste generation, composition, collection, recovery and disposal in Nairobi, Nakuru, Kisumu and Uasin Gishu counties.\n\nSpeaking during the launch, Barasa said waste should no longer be viewed merely as an e - Facebook",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi3gFBVV95cUxNaVNQc19XOGtfRURCd2pnUzBaVkpNTm43UTJZemF1MDJXZklZT0l6WUlzV1V0dWtHeXI3VHd0NWhYdnkyRGdRa3VQNmZIYTNPNVNYSUxhMzVVYy1MV3R3SFducTlEOXQyT0U1WVMtRz",
+    "sources": [
+      {
+        "name": "google_news_recycling",
+        "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNaVNQc19XOGtfRURCd2pnUzBaVkpNTm43UTJZemF1MDJXZklZT0l6WUlzV1V0dWtHeXI3VHd0NWhYdnkyRGdRa3VQNmZIYTNPNVNYSUxhMzVVYy1MV3R3SFducTlEOXQyT0U1WVMtRzdZTVhFNVJCSHRlODRCNWlhTFJRaGN4UDhzVzRkRmFEcmhWdDFDMWdDdW1TV1c4Rko2OTlJdkl0TDktdnE3SnlzZm9pcW5KempOVV9UYkdUZmJuQ1FndXUtaEVnWHFKS0E0cndjbm0xT2tmUElZX1E?oc=5",
         "type": "rss"
       }
     ]
