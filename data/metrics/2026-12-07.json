@@ -1,0 +1,41 @@
+{
+  "date": "2026-12-07",
+  "total_events": 23,
+  "by_company": {
+    "glencore": {
+      "count": 17,
+      "sentiment_avg": 0.0
+    },
+    "waste_connections": {
+      "count": 3,
+      "sentiment_avg": 0.17
+    },
+    "umicore": {
+      "count": 1,
+      "sentiment_avg": 0.0
+    }
+  },
+  "by_topic": {
+    "earnings": {
+      "count": 18,
+      "sentiment_avg": 0.03
+    },
+    "industry_general": {
+      "count": 17,
+      "sentiment_avg": 0.03
+    },
+    "guidance": {
+      "count": 8,
+      "sentiment_avg": 0.0
+    },
+    "circular_economy_policy": {
+      "count": 1,
+      "sentiment_avg": 0.0
+    }
+  },
+  "baselines_used": {
+    "companies": {},
+    "topics": {}
+  },
+  "supply_chain_activity": []
+}

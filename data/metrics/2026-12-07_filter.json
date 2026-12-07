@@ -1,0 +1,16 @@
+{
+  "total_raw": 256,
+  "dup_title": 132,
+  "no_date": 0,
+  "too_old": 88,
+  "gate1_fail": 0,
+  "gate2_fail": 7,
+  "passed": 29,
+  "gate2_samples": [
+    "DNB Carnegie cuts its target price for Tomra to 65 Norwegian kroner (75), reiterates sell - www.mark",
+    "REG - Glencore PLC - 2026 Annual Investor Update - TradingView",
+    "Australia's Coronado jumps over 20% after rejecting report on Glencore debt talks - Reuters",
+    "Veolia Environnement SA (VVD.SG) Seasonal returns chart - Yahoo Finance UK",
+    "FTSE Veolia Environnement Index (SSVIE.FGI) Seasonal returns chart - Yahoo Finance - Yahoo Finance S"
+  ]
+}
