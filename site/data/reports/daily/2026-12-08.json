@@ -1,0 +1,248 @@
+{
+  "date": "2026-12-08",
+  "generated_at": "2026-12-08T19:58:46.863618Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "waste_connections-2026-12-08-015",
+      "importance_score": 0.9,
+      "importance_reasons": [
+        "涉及財報",
+        "情緒極端"
+      ],
+      "title": "RBC Capital maintains Waste Connections at Outperform, keeps price target at $221 - TradingView",
+      "companies": [
+        "waste_connections"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 1.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNaEZhZ3dtU01rVTBNLTJKRkdkWXY3ZjNGaUZKZWpMWWx3ZFUydkhIQm9IVkNzQ2tvSjdCellQdlFsSUlFZEU5U2RsQ21Bbi1qUG5GM0tjdl9qVEJXQUxwc1IxN0hPSGk1MjVuV1F4d1czSW1YUGRacGNLUTNUWE5mRXZwVzJiTWF4YVFhRXlzVjZQTGpiR2lpMm4tVkxFamdBX3dGMGQ5dzJIdXQ2U3I5VFhrZUdBQXQ0UkljZFpSZTYwdHpoUEh6Z09ZTHZyd2ZZMDA5SXQ2MWo?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "glencore-2026-12-08-001",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "US in talks with Glencore, First Quantum to build copper smelter, FT reports - Reuters",
+      "companies": [
+        "glencore"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPMFhWbTM0NWJxR1NuUkFIWVJLdVY0V1UxRlV2LXk4UHZqM0d4ZHRzNk05bGdYSy1TSkJqSHVYTGdweGVPOVB5cVU2YTdISkFZcWxMVUpZd3VnaG0tcHdBYVlfVnFGWTdNOEVyTGVJUDNvZGFaQm1qTWhpQldzdXFiRnFIWkEzR2hDYUx3OXJlclQxdmtiLXdpdnloVmFIeUVKMmU1LURNdmNiWTVEUmJxQ25SM2NsRm45YmFTUkFfVnF3cmtCVnR0TA?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "glencore-2026-12-08-002",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "US courts Glencore, First Quantum for new copper smelter - Mining.com",
+      "companies": [
+        "glencore"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQeDRrcjV2OXNJR21fQXNaZk5JVVJ1ckJyTU9ERW1FQlVRcEpLSURyVnVWUndWREM1aExJYzRmaGF3NXhhbjBaRFZwNTQ2YVRVcnR6U3czd05HVW1IV05feDlfYmxNdzZpT09MV3B6RUZmU19iZlZURVA1R2JZSjktMVVQeXM5dw?oc=5"
+    },
+    {
+      "rank": 4,
+      "event_id": "glencore-2026-12-08-003",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "U.S. reportedly in talks with Glencore, First Quantum to build copper smelter - The Globe and Mail",
+      "companies": [
+        "glencore"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPR0toVFl5M2pDMjQwS3ZMSjhuODZBUHM2cFJPMWtwLVI4amstdjkwdVROZXdlc3RxUGJEOHVfRmRRaDJIQkQtRjZVVEtRRnI5YXlNMXN5Qm9mUktpVlU0d1h0Q3BucXBEeTZaelJuLVVBeDlMUFpsd09Oa0NtRHVadUJKUHRQMWt1ZTQ1YkEyVFBEbldDSG51aWM4UkVDc1JDYVByZUtnNklQY2ttMEpJ?oc=5"
+    },
+    {
+      "rank": 5,
+      "event_id": "glencore-2026-12-08-004",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "U.S. is said to be in talks with Glencore, First Quantum on Alabama copper smelter - Quartz",
+      "companies": [
+        "glencore"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5nVHZiWnh4UE9TSzJRblVQUm5FTEVSTm5nMEhfTUtxYV9QRHFNMFZORVVzMmZSYlZMczJhdFI3c0x1dzhseVg3cVg1Qi1kZTQ5alFqcFZWYXNucVBEMWVTUkUtRUVDbnZYQUQ3QnlYVGFBb1Z4bzhhNk1n?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "earnings": {
+      "today": 12,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.12,
+      "sentiment_7d_avg": null
+    },
+    "industry_general": {
+      "today": 16,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.16,
+      "sentiment_7d_avg": null
+    },
+    "guidance": {
+      "today": 3,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.17,
+      "sentiment_7d_avg": null
+    },
+    "battery_recycling": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 20,
+    "sentiment_distribution": {
+      "positive": 5,
+      "neutral": 15,
+      "negative": 0
+    },
+    "top_companies": [
+      {
+        "id": "glencore",
+        "count": 14
+      },
+      {
+        "id": "waste_connections",
+        "count": 3
+      },
+      {
+        "id": "veolia",
+        "count": 1
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "industry_general",
+        "count": 16
+      },
+      {
+        "id": "earnings",
+        "count": 12
+      },
+      {
+        "id": "guidance",
+        "count": 3
+      },
+      {
+        "id": "battery_recycling",
+        "count": 1
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 257,
+    "dup_title": 134,
+    "too_old": 89,
+    "gate1_blocked": 2,
+    "gate2_blocked": 7,
+    "passed": 25,
+    "pass_rate": "20.3%",
+    "gate2_block_rate": "5.7%",
+    "gate2_samples": [
+      "Tomra Systems ASA (TMRA.HM) Seasonal returns chart - Yahoo Finance UK",
+      "DNB Carnegie cuts its target price for Tomra to 65 Norwegian kroner (75), reiterates sell - www.mark",
+      "Tomra Systems ASA (TMRA.HM) Seasonal returns chart - Yahoo Finance - Yahoo Finance Singapore",
+      "ETFs que Investem em Ações de TOMRA Systems ASA - TradingView",
+      "Veolia Environnement SA (VVD.SG) Seasonal returns chart - Yahoo Finance UK"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 20 則事件，焦點為嘉能可、WCN、威立雅相關動態：「RBC Capital maintains Waste Connections at Outperform, ke...」。整體情緒偏正面，市場信心回溫。",
+    "signals": [
+      {
+        "text": "RBC Capital maintains Waste Connections at Outperform, keeps price target at ...（財報、產業通用）",
+        "level": "red"
+      },
+      {
+        "text": "US in talks with Glencore, First Quantum to build copper smelter, FT reports ...（財報、產業通用）",
+        "level": "yellow"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}

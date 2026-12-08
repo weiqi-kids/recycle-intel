@@ -1,0 +1,16 @@
+{
+  "total_raw": 257,
+  "dup_title": 134,
+  "no_date": 0,
+  "too_old": 89,
+  "gate1_fail": 2,
+  "gate2_fail": 7,
+  "passed": 25,
+  "gate2_samples": [
+    "Tomra Systems ASA (TMRA.HM) Seasonal returns chart - Yahoo Finance UK",
+    "DNB Carnegie cuts its target price for Tomra to 65 Norwegian kroner (75), reiterates sell - www.mark",
+    "Tomra Systems ASA (TMRA.HM) Seasonal returns chart - Yahoo Finance - Yahoo Finance Singapore",
+    "ETFs que Investem em Ações de TOMRA Systems ASA - TradingView",
+    "Veolia Environnement SA (VVD.SG) Seasonal returns chart - Yahoo Finance UK"
+  ]
+}
