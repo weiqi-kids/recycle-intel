@@ -1,0 +1,16 @@
+{
+  "total_raw": 256,
+  "dup_title": 141,
+  "no_date": 0,
+  "too_old": 93,
+  "gate1_fail": 3,
+  "gate2_fail": 6,
+  "passed": 13,
+  "gate2_samples": [
+    "Tomra Systems ASA (TMRA.HM) Seasonal returns chart - Yahoo Finance UK",
+    "DNB Carnegie cuts its target price for Tomra to 65 Norwegian kroner (75), reiterates sell - marketsc",
+    "Tomra Systems ASA (TMRA.HM) Seasonal returns chart - Yahoo Finance - Yahoo Finance Singapore",
+    "Glencore just called this an \"exceptionally strong year\". So why is its share price down a quarter s",
+    "CalFFlex advancing residential film test bales as SB 54 looms"
+  ]
+}
