@@ -1,29 +1,149 @@
 {
   "date": "2026-12-12",
-  "generated_at": "2026-12-12T01:04:19.972077Z",
-  "top_events": [],
+  "generated_at": "2026-12-12T23:38:05.462262Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "abtc-2026-12-12-002",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "American Battery Technology (ABAT) Stock Looks Above Fair Value Following A 95% Slide - Simply Wall St",
+      "companies": [
+        "abtc"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOUDdhWEdETTFST2VPMUJwMk1BNHZhaGVZNk1vRW1wQV84NU1uWjRnNklaX1k5OXpQY3dOeWp5Q1ZJUXltWW1yMEpBQ1Y4Q09aMTNfSERPb3Fjb3F3YWlvMnlfU2kwZWZFbGJFSjdNSTRIOVZWbmhHM0Z6RDUyZXRDQUJuQThfZFZ1LUpDQnJyQURCQlJGNDBLRHA0NWIxWHRVRThheTRGRW4yeE9IaFI1UWdwdHJZSk1lVnUyM2NkdmlOTzJvc0ZxM21pRXNTWUFmQkZ0THRoZE1MZkctRXVEb09pY9IB6AFBVV95cUxPMTFZdVotUEIxdDFneEtNc3IwcXJVVTdVeGk1a1VnN3lNc3hHdGlCY3NTTDhGNFNVRWVjOVdJZF9Zc0ZtcGdUQWxGV092cGRNVExRUHItb2l4b3BIMkk3VldtUFcxTld1TGpTb1ZTQ1l3ay1nQS01NnFYRTFkYjhabjQ4UlFyaUt3b194NWVNTGt5bXZKOW95WG9VRGoxVG84RDBTaHdjQkV4X0U3SmZidWNoQi1MbVI2RlJYWHQ2WS0wYUpTZG05NmlUSmRXVDU5SWwteG1mRmhXWVp0ZF9aVDJhQkU2NjZz?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "glencore-2026-12-12-001",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Key facts: Glencore transfers Koniambo stake; target rises to 680.58p - TradingView",
+      "companies": [
+        "glencore"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQOFpkVjVkMUhxejZvWG91bElxSVRSM3BzNGpLN1A3cXNOWERuamZ4MUhGaTdrZHJKY0JITFVBVUpnREZERUZqUWJxREdBa2M3OWFWVG1TS2lHd25nTFhNbTJUYU9ZTGpydDgtVGUydEtRaXZpN1hEOUZVbkhqSnM3UHh2TnNabGcxeTlfUHVja3ZMdmdPOGpiNnVaRS1mM0tIaXJRYzNkQmZ2TWVub2lObjJQaW9iMEJnbnZzV2xvbTlJSUo0WjR6bQ?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "unknown-2026-12-12-003",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Electrolyte Recovery Concentrate Market To 2035: Recycling Mandates and EV Battery Waste Drive Expansion - News and Statistics - IndexBox",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "circular_economy_policy",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOY1dieHAzNXlLTnBzVXJlNGEzQXY5b3FDRG9SY3ZmX0FJTmtxXzN4aG9kRE9EeU9aOGtTWVVtQXVkdW5mb3JMVDNMNWVSS0xzZ2JzQWczczVDOF9JTjBKVmV6NC1LM2tTMXRpRmlhZnNnZldVRFBEd2NVaE1EMmlwYXBaOTVHek9fRDJ0cFZPdGhjdDEyM2RxOTI5NzV1TDdraEh3Ykl5U1NLMnZnaXI0TmR1cXZjSVBUeFJ3Tmw5RkVodkp2T3JUaldiSzBBaXozTTNDZ2NDOVgxcUVsSWExTUZlWEhGM1lpaXVCZDh4eU11X01X?oc=5"
+    }
+  ],
   "anomalies": [],
-  "topic_trends": {},
+  "topic_trends": {
+    "earnings": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "industry_general": {
+      "today": 2,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "circular_economy_policy": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
   "supply_chain_activity": [],
   "stats": {
-    "total_events": 0,
+    "total_events": 3,
     "sentiment_distribution": {
       "positive": 0,
-      "neutral": 0,
+      "neutral": 3,
       "negative": 0
     },
-    "top_companies": [],
-    "top_topics": []
+    "top_companies": [
+      {
+        "id": "glencore",
+        "count": 1
+      },
+      {
+        "id": "abtc",
+        "count": 1
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "industry_general",
+        "count": 2
+      },
+      {
+        "id": "earnings",
+        "count": 1
+      },
+      {
+        "id": "circular_economy_policy",
+        "count": 1
+      }
+    ]
   },
   "filter_audit": {
-    "total_raw": 257,
-    "dup_title": 145,
-    "too_old": 88,
-    "gate1_blocked": 3,
-    "gate2_blocked": 7,
-    "passed": 14,
-    "pass_rate": "12.5%",
-    "gate2_block_rate": "6.2%",
+    "total_raw": 514,
+    "dup_title": 300,
+    "too_old": 179,
+    "gate1_blocked": 6,
+    "gate2_blocked": 10,
+    "passed": 19,
+    "pass_rate": "8.9%",
+    "gate2_block_rate": "4.7%",
     "gate2_samples": [
       "Tomra Systems ASA (TMRA.HM) Seasonal returns chart - Yahoo Finance UK",
       "DNB Carnegie cuts its target price for Tomra to 65 Norwegian kroner (75), reiterates sell - www.mark",
@@ -34,14 +154,14 @@
     "alert": false
   },
   "llm_analysis": {
-    "summary": "2026-12-12 無回收產業相關事件。市場處於平靜狀態，無重大訊號。",
+    "summary": "今日共 3 則事件，焦點為嘉能可、美國電池相關動態：「American Battery Technology (ABAT) Stock Looks Above Fair...」。主要關注主題為產業通用、財報、循環經濟政策，市場情緒中性。",
     "signals": [
       {
-        "text": "今日無重大異常訊號，產業動態平穩。",
-        "level": "green"
+        "text": "American Battery Technology (ABAT) Stock Looks Above Fair Value Following A 9...（財報、產業通用）",
+        "level": "yellow"
       },
       {
-        "text": "建議持續監控後續發展動態。",
+        "text": "Key facts: Glencore transfers Koniambo stake; target rises to 680.58p - Tradi...",
         "level": "green"
       }
     ]

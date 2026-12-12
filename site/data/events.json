@@ -1,5 +1,63 @@
 [
   {
+    "id": "glencore-2026-12-12-001",
+    "date": "2026-12-12",
+    "companies": [
+      "glencore"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "Key facts: Glencore transfers Koniambo stake; target rises to 680.58p - TradingView",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiyAFBVV95cUxQOFpkVjVkMUhxejZvWG91bElxSVRSM3BzNGpLN1A3cXNOWERuamZ4MUhGaTdrZHJKY0JITFVBVUpnREZERUZqUWJxREdBa2M3OWFWVG1TS2lHd25nTFhNbTJUYU9ZTGpydDgtVGUydE",
+    "sources": [
+      {
+        "name": "glencore",
+        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQOFpkVjVkMUhxejZvWG91bElxSVRSM3BzNGpLN1A3cXNOWERuamZ4MUhGaTdrZHJKY0JITFVBVUpnREZERUZqUWJxREdBa2M3OWFWVG1TS2lHd25nTFhNbTJUYU9ZTGpydDgtVGUydEtRaXZpN1hEOUZVbkhqSnM3UHh2TnNabGcxeTlfUHVja3ZMdmdPOGpiNnVaRS1mM0tIaXJRYzNkQmZ2TWVub2lObjJQaW9iMEJnbnZzV2xvbTlJSUo0WjR6bQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "abtc-2026-12-12-002",
+    "date": "2026-12-12",
+    "companies": [
+      "abtc"
+    ],
+    "topics": [
+      "earnings",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "American Battery Technology (ABAT) Stock Looks Above Fair Value Following A 95% Slide - Simply Wall St",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi4wFBVV95cUxOUDdhWEdETTFST2VPMUJwMk1BNHZhaGVZNk1vRW1wQV84NU1uWjRnNklaX1k5OXpQY3dOeWp5Q1ZJUXltWW1yMEpBQ1Y4Q09aMTNfSERPb3Fjb3F3YWlvMnlfU2kwZWZFbGJFSjdNST",
+    "sources": [
+      {
+        "name": "abtc",
+        "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOUDdhWEdETTFST2VPMUJwMk1BNHZhaGVZNk1vRW1wQV84NU1uWjRnNklaX1k5OXpQY3dOeWp5Q1ZJUXltWW1yMEpBQ1Y4Q09aMTNfSERPb3Fjb3F3YWlvMnlfU2kwZWZFbGJFSjdNSTRIOVZWbmhHM0Z6RDUyZXRDQUJuQThfZFZ1LUpDQnJyQURCQlJGNDBLRHA0NWIxWHRVRThheTRGRW4yeE9IaFI1UWdwdHJZSk1lVnUyM2NkdmlOTzJvc0ZxM21pRXNTWUFmQkZ0THRoZE1MZkctRXVEb09pY9IB6AFBVV95cUxPMTFZdVotUEIxdDFneEtNc3IwcXJVVTdVeGk1a1VnN3lNc3hHdGlCY3NTTDhGNFNVRWVjOVdJZF9Zc0ZtcGdUQWxGV092cGRNVExRUHItb2l4b3BIMkk3VldtUFcxTld1TGpTb1ZTQ1l3ay1nQS01NnFYRTFkYjhabjQ4UlFyaUt3b194NWVNTGt5bXZKOW95WG9VRGoxVG84RDBTaHdjQkV4X0U3SmZidWNoQi1MbVI2RlJYWHQ2WS0wYUpTZG05NmlUSmRXVDU5SWwteG1mRmhXWVp0ZF9aVDJhQkU2NjZz?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-12-003",
+    "date": "2026-12-12",
+    "companies": [],
+    "topics": [
+      "circular_economy_policy",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Electrolyte Recovery Concentrate Market To 2035: Recycling Mandates and EV Battery Waste Drive Expansion - News and Statistics - IndexBox",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi9AFBVV95cUxOY1dieHAzNXlLTnBzVXJlNGEzQXY5b3FDRG9SY3ZmX0FJTmtxXzN4aG9kRE9EeU9aOGtTWVVtQXVkdW5mb3JMVDNMNWVSS0xzZ2JzQWczczVDOF9JTjBKVmV6NC1LM2tTMXRpRmlhZn",
+    "sources": [
+      {
+        "name": "google_news_battery_recycling",
+        "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOY1dieHAzNXlLTnBzVXJlNGEzQXY5b3FDRG9SY3ZmX0FJTmtxXzN4aG9kRE9EeU9aOGtTWVVtQXVkdW5mb3JMVDNMNWVSS0xzZ2JzQWczczVDOF9JTjBKVmV6NC1LM2tTMXRpRmlhZnNnZldVRFBEd2NVaE1EMmlwYXBaOTVHek9fRDJ0cFZPdGhjdDEyM2RxOTI5NzV1TDdraEh3Ykl5U1NLMnZnaXI0TmR1cXZjSVBUeFJ3Tmw5RkVodkp2T3JUaldiSzBBaXozTTNDZ2NDOVgxcUVsSWExTUZlWEhGM1lpaXVCZDh4eU11X01X?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
     "id": "tomra-2026-12-11-001",
     "date": "2026-12-11",
     "companies": [
@@ -460,6 +518,26 @@
     ]
   },
   {
+    "id": "sims-2026-12-10-012",
+    "date": "2026-12-10",
+    "companies": [
+      "sims"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Sims (ASX:SGM) - Stock Analysis - Simply Wall St",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMibkFVX3lxTE1JUklPeVUtaHNfUmZpMXpmRDdPdEQ5UkVobGxOT1RfNXdZT2dvWmV2elU0NzdZeU5ZTldIYU1SblNUc0p5LTN3dmMzbkE0WmJGM3JmbldNVEV0RE1hUk5oM3c5dkVGMWtESEQ5bS13?o",
+    "sources": [
+      {
+        "name": "sims",
+        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1JUklPeVUtaHNfUmZpMXpmRDdPdEQ5UkVobGxOT1RfNXdZT2dvWmV2elU0NzdZeU5ZTldIYU1SblNUc0p5LTN3dmMzbkE0WmJGM3JmbldNVEV0RE1hUk5oM3c5dkVGMWtESEQ5bS13?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
     "id": "glencore-2026-12-09-001",
     "date": "2026-12-09",
     "companies": [
@@ -694,6 +772,26 @@
       {
         "name": "waste_connections",
         "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE4yd2hZYlk2Sjh6MDkxWEh6MUdpZWxrLUFJTVZFT1AzREdYeXVQYzAzUGtMdFV2VldFMDlyMVh6UkxlZUxrNnE5VWsxTVZkNzgwd19BTUVkZTZtYmdPSGRXdEFrWUFURzh6?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "glencore-2026-12-09-013",
+    "date": "2026-12-09",
+    "companies": [
+      "glencore"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Glencore plc (GLNCY) Analyst/Investor Day - Slideshow - Seeking Alpha",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMilAFBVV95cUxOLWlLVUdfUk5DMFNWYnZtOHlkM2FuU2tGYjVkcF8yclBVSm1ld0twb0lPV1BrVkdrN0tZS3RDLVdqNkRVcTYxOGZ6d0p4eUJ1ZXdWZi1HVnRjNHZlSG9DS0wyYjhJYmpMVjJQTmhLOV",
+    "sources": [
+      {
+        "name": "glencore",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOLWlLVUdfUk5DMFNWYnZtOHlkM2FuU2tGYjVkcF8yclBVSm1ld0twb0lPV1BrVkdrN0tZS3RDLVdqNkRVcTYxOGZ6d0p4eUJ1ZXdWZi1HVnRjNHZlSG9DS0wyYjhJYmpMVjJQTmhLOVdwbTdZZ2tPcFNjWVVpR01USEFFMUlOaGhiN2pBQ1VnMlROeDJE?oc=5",
         "type": "rss"
       }
     ]

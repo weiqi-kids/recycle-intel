@@ -1,11 +1,11 @@
 {
-  "total_raw": 257,
-  "dup_title": 145,
+  "total_raw": 514,
+  "dup_title": 300,
   "no_date": 0,
-  "too_old": 88,
-  "gate1_fail": 3,
-  "gate2_fail": 7,
-  "passed": 14,
+  "too_old": 179,
+  "gate1_fail": 6,
+  "gate2_fail": 10,
+  "passed": 19,
   "gate2_samples": [
     "Tomra Systems ASA (TMRA.HM) Seasonal returns chart - Yahoo Finance UK",
     "DNB Carnegie cuts its target price for Tomra to 65 Norwegian kroner (75), reiterates sell - www.mark",
