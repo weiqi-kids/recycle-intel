@@ -1,0 +1,50 @@
+{
+  "date": "2026-12-12",
+  "generated_at": "2026-12-12T01:04:19.972077Z",
+  "top_events": [],
+  "anomalies": [],
+  "topic_trends": {},
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 0,
+    "sentiment_distribution": {
+      "positive": 0,
+      "neutral": 0,
+      "negative": 0
+    },
+    "top_companies": [],
+    "top_topics": []
+  },
+  "filter_audit": {
+    "total_raw": 257,
+    "dup_title": 145,
+    "too_old": 88,
+    "gate1_blocked": 3,
+    "gate2_blocked": 7,
+    "passed": 14,
+    "pass_rate": "12.5%",
+    "gate2_block_rate": "6.2%",
+    "gate2_samples": [
+      "Tomra Systems ASA (TMRA.HM) Seasonal returns chart - Yahoo Finance UK",
+      "DNB Carnegie cuts its target price for Tomra to 65 Norwegian kroner (75), reiterates sell - www.mark",
+      "Tomra Systems ASA (TMRA.HM) Seasonal returns chart - Yahoo Finance - Yahoo Finance Singapore",
+      "Glencore exits New Caledonia nickel business - SWI swissinfo.ch",
+      "Glencore just called this an \"exceptionally strong year\". So why is its share price down a quarter s"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "2026-12-12 無回收產業相關事件。市場處於平靜狀態，無重大訊號。",
+    "signals": [
+      {
+        "text": "今日無重大異常訊號，產業動態平穩。",
+        "level": "green"
+      },
+      {
+        "text": "建議持續監控後續發展動態。",
+        "level": "green"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}

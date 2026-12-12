@@ -1,0 +1,16 @@
+{
+  "total_raw": 257,
+  "dup_title": 145,
+  "no_date": 0,
+  "too_old": 88,
+  "gate1_fail": 3,
+  "gate2_fail": 7,
+  "passed": 14,
+  "gate2_samples": [
+    "Tomra Systems ASA (TMRA.HM) Seasonal returns chart - Yahoo Finance UK",
+    "DNB Carnegie cuts its target price for Tomra to 65 Norwegian kroner (75), reiterates sell - www.mark",
+    "Tomra Systems ASA (TMRA.HM) Seasonal returns chart - Yahoo Finance - Yahoo Finance Singapore",
+    "Glencore exits New Caledonia nickel business - SWI swissinfo.ch",
+    "Glencore just called this an \"exceptionally strong year\". So why is its share price down a quarter s"
+  ]
+}
