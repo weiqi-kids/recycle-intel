@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T23:38:04.974274+00:00",
+  "updated_at": "2026-12-13T23:26:08.396666+00:00",
   "companies": {
     "tomra": {
       "name": "TOMRA Systems",
@@ -240,19 +240,6 @@
         }
       ]
     },
-    "umicore": {
-      "name": "Umicore",
-      "short_name": "優美科",
-      "ticker": "UMI.BR",
-      "holders": [
-        {
-          "holder": "Pacer Advisors, Inc.",
-          "shares": 1222,
-          "pct_held": 0.0,
-          "value": 21556
-        }
-      ]
-    },
     "veolia": {
       "name": "Veolia Environnement",
       "short_name": "威立雅",
@@ -294,7 +281,7 @@
           "holder": "PUBLIC EMPLOYEES RETIREMENT SYSTEM OF OHIO",
           "shares": 81202,
           "pct_held": 0.04,
-          "value": 1574506
+          "value": 1588311
         }
       ]
     },

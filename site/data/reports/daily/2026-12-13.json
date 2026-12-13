@@ -1,0 +1,154 @@
+{
+  "date": "2026-12-13",
+  "generated_at": "2026-12-13T23:26:09.236051Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "glencore-2026-12-13-002",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Glencore targets March 2027 to close sale of 40% DRC copper and cobalt stake to US backed Orion CMC - Green Building Africa",
+      "companies": [
+        "glencore"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOaENfaVNDNVByVk95c0FqeERfdWw4a2NXcUdJN0xrUG1PcmZndGVFN2h6bHp3QjRfSEh4LWVZcTU4VHpjb2lWMlJ6bkk5Q2ZpMnhHZXlqelR1WXBJakdGU3ZLYVJXaW1jaE9uVEloV0JVc0hTSkdjWThNVFhsWFhfRTQwWjlVYlZYRmo2Q3huT1hTd0NDME80NE5yQjdCWjhhN3RpTGhJZHRWS3F4eXlPQkhrZkJXWnl6RnlnY1hKTUt0RTUwZU1WQUgtbXpoQUZPUjVZ?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "glencore-2026-12-13-003",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Uzbek President discusses mining projects with Traxys and Glencore - UzDaily.uz",
+      "companies": [
+        "glencore"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQUVhoeTZCb3h4WDlnZjR0OE9qakp1STl4UjAwcWJPNmpWMjNSb2RIN09McFRrcU1La1ZPSkxNQ2FneTUzOXhXaVJZa0MwY0Z5TERNREVjNHhzMi0yYlF3WUZYYXRpS0prQTVXX2o5anZrLXF2X05jVVBsTWpuNmxsRV9JXzhhTmh6VFV6V2JtV2MyNHFJal9zVA?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "unknown-2026-12-13-001",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "TMRAY Stock Price and Chart — OTC:TMRAY - TradingView",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNZ05uMmlLcVJLVFJjdi13RlR0OV9kVVhUSlpBcmZTLURjSF82TU1PUTFpcExJY0k1UDJfVTh6V0lzVGpXd0dZTHRpQ0RqVURpYVB5QThxYmYyLXlmay04THBaNm05aEdJM0s1LXhxVlVmek9OMGlLdjNNSGg2ZXFpOURCellYQlhxRjBZNm9JMkJQQno2ejMtT2QtVW9iOFhTaFdoWExEZGtubm9OT29ORVcwYldJSE1WUlE?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "industry_general": {
+      "today": 3,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "earnings": {
+      "today": 2,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 3,
+    "sentiment_distribution": {
+      "positive": 0,
+      "neutral": 3,
+      "negative": 0
+    },
+    "top_companies": [
+      {
+        "id": "glencore",
+        "count": 2
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "industry_general",
+        "count": 3
+      },
+      {
+        "id": "earnings",
+        "count": 2
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 256,
+    "dup_title": 154,
+    "too_old": 93,
+    "gate1_blocked": 3,
+    "gate2_blocked": 3,
+    "passed": 3,
+    "pass_rate": "2.9%",
+    "gate2_block_rate": "2.9%",
+    "gate2_samples": [
+      "Glencore just called this an \"exceptionally strong year\". So why is its share price down a quarter s",
+      "Glencore exits New Caledonia nickel business - SWI swissinfo.ch",
+      "CalFFlex advancing residential film test bales as SB 54 looms"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 3 則事件，焦點為嘉能可相關動態：「Glencore targets March 2027 to close sale of 40% DRC copp...」。主要關注主題為產業通用、財報，市場情緒中性。",
+    "signals": [
+      {
+        "text": "Glencore targets March 2027 to close sale of 40% DRC copper and cobalt stake ...（財報、產業通用）",
+        "level": "yellow"
+      },
+      {
+        "text": "Uzbek President discusses mining projects with Traxys and Glencore - UzDaily.uz（財報、產業通用）",
+        "level": "yellow"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}
