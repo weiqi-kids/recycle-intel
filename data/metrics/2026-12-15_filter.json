@@ -1,0 +1,15 @@
+{
+  "total_raw": 237,
+  "dup_title": 129,
+  "no_date": 0,
+  "too_old": 85,
+  "gate1_fail": 3,
+  "gate2_fail": 4,
+  "passed": 16,
+  "gate2_samples": [
+    "Tomra Systems ASA (TOMO.XC) Seasonal returns chart - Yahoo Finance UK",
+    "Glencore just called this an \"exceptionally strong year\". So why is its share price down a quarter s",
+    "Glencore exits New Caledonia nickel business - SWI swissinfo.ch",
+    "Veolia Environnement (VIE) Plans Calculator Rollout Across Multiple Regions in 2027 - TradingView"
+  ]
+}

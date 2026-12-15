@@ -1,0 +1,49 @@
+{
+  "date": "2026-12-15",
+  "generated_at": "2026-12-15T04:23:22.813569Z",
+  "top_events": [],
+  "anomalies": [],
+  "topic_trends": {},
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 0,
+    "sentiment_distribution": {
+      "positive": 0,
+      "neutral": 0,
+      "negative": 0
+    },
+    "top_companies": [],
+    "top_topics": []
+  },
+  "filter_audit": {
+    "total_raw": 237,
+    "dup_title": 129,
+    "too_old": 85,
+    "gate1_blocked": 3,
+    "gate2_blocked": 4,
+    "passed": 16,
+    "pass_rate": "14.8%",
+    "gate2_block_rate": "3.7%",
+    "gate2_samples": [
+      "Tomra Systems ASA (TOMO.XC) Seasonal returns chart - Yahoo Finance UK",
+      "Glencore just called this an \"exceptionally strong year\". So why is its share price down a quarter s",
+      "Glencore exits New Caledonia nickel business - SWI swissinfo.ch",
+      "Veolia Environnement (VIE) Plans Calculator Rollout Across Multiple Regions in 2027 - TradingView"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "2026-12-15 無回收產業相關事件。市場處於平靜狀態，無重大訊號。",
+    "signals": [
+      {
+        "text": "今日無重大異常訊號，產業動態平穩。",
+        "level": "green"
+      },
+      {
+        "text": "建議持續監控後續發展動態。",
+        "level": "green"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}
