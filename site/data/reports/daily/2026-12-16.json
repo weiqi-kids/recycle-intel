@@ -1,45 +1,216 @@
 {
   "date": "2026-12-16",
-  "generated_at": "2026-12-16T03:25:08.535558Z",
-  "top_events": [],
+  "generated_at": "2026-12-16T18:37:12.891907Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "glencore-2026-12-16-001",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Radiant World Executive Admits Fabricating Glencore Emails - Bloomberg.com",
+      "companies": [
+        "glencore"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPZUQ3YzlCdDB0V0xKUlU4Zi1iQ1ZsbG05Q1o3ektIX3h6MkJRd0dNUENDQl9KN25vbnctcld4NHd1TkN0RzN2ODdOdGJ1RnQ4X3Nqc1JES0JPWEZRT3l4SkIza29COU1ic01yTmcycXpUcFowSXFIT21yWC1jSl9LczZVaUthclZhcVdSd3UwakVuMTRUUnA1cy1mcHhDT1NsX2w1ZUlHNFB4MWFQd3NvVXhsaTQ?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "waste_connections-2026-12-16-006",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Waste Connections Stock Is Down 12%—Has the Market Created a Buying Opportunity? - Yahoo Finance",
+      "companies": [
+        "waste_connections"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPb0lNb1QwMUp4NWZGNDlfSzQ5bmQtengwNkIzRVJOb1JfRjFlalByNEVjelhEdkQ1cWp3ZzExalc5cEhwZndveFpvbVQ5dk9LVzlqbnlwdDBBSms4Q2JyZVhLejZ5M2ZFMlAwR1k4ckVNR2Q3ck5URGhoR0tEbnc3LTkyLXVrTk5OcjZyazVnWDByX1JKdlctS3hvazk?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "unknown-2026-12-16-007",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Waste Mgmt downgraded by Barclays with a new price target - Quantisnow",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQUDNGSGpaMGh5bnJMV3NPSFVaUWZEMVBnOUNFN3hCTjVrZ2FENEJ3NzV6anVNanRaWnZzV3RSNzdXTml4X0d0aGtmRTRobXg1Q19GaGltRk9mc0o4MWIwOTZVckktQVBjR0ZUVTU4SHU3a0pyLXF2SlNsbkczS2g3X2piRWVzbUVLWC1RNkNHX3JVSFhSLTlYUHV0RWNvNG5SSkE?oc=5"
+    },
+    {
+      "rank": 4,
+      "event_id": "glencore-2026-12-16-002",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Glencore fixes new Uthalden crude tanker for up to eight years - TradeWinds News",
+      "companies": [
+        "glencore"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPTWJTeXg5a2JETXJtTy1iWWQwVEx5cUNVbmI0WXVOV1NkajNtRHZNQjhrMnJ2MWFfNndZOUY3dkdqMklSdTU4dGRieHVoelBIQWtvSzJqQmxkamxwSEY1bjNTenRMbFV6OEkzTXdFdXpVUVZMTjJhd3lLb2hYdlFMallNTS1NMWxReHJOOFR5VW9WWGFDeC1seFIyTkx6VkN6Y2gtb0lPdXYwZEZWc0o5dXhhdw?oc=5"
+    },
+    {
+      "rank": 5,
+      "event_id": "glencore-2026-12-16-003",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "New Caledonia’s Koniambo Nickel has four bidders to replace Glencore, owner says - Mining.com",
+      "companies": [
+        "glencore"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNb0YtOWlLWFVGYWtrNzQ5eUlSdW5GeUxmRW1mOUwyUy1xbGt6dFhMdEpvTDAzbVQwbkhUVGp5SHBHRjRSeG80NTFvNDBtdU5KR0VtYzZCa2NzeU9RZ1JHclRWS0VEY08wOFZqYUhXVmFscGd5dDE0R1lYMWttTklDa21fY1M0Y0ctcm80aFplVFRMVE91NEh1NmNsdzZ2MFR3TnRHOTR2enhXUQ?oc=5"
+    }
+  ],
   "anomalies": [],
-  "topic_trends": {},
+  "topic_trends": {
+    "earnings": {
+      "today": 3,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "industry_general": {
+      "today": 6,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "circular_economy_policy": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
   "supply_chain_activity": [],
   "stats": {
-    "total_events": 0,
+    "total_events": 8,
     "sentiment_distribution": {
       "positive": 0,
-      "neutral": 0,
+      "neutral": 8,
       "negative": 0
     },
-    "top_companies": [],
-    "top_topics": []
+    "top_companies": [
+      {
+        "id": "glencore",
+        "count": 5
+      },
+      {
+        "id": "waste_connections",
+        "count": 1
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "industry_general",
+        "count": 6
+      },
+      {
+        "id": "earnings",
+        "count": 3
+      },
+      {
+        "id": "circular_economy_policy",
+        "count": 1
+      }
+    ]
   },
   "filter_audit": {
-    "total_raw": 157,
-    "dup_title": 79,
-    "too_old": 67,
+    "total_raw": 412,
+    "dup_title": 216,
+    "too_old": 161,
     "gate1_blocked": 1,
-    "gate2_blocked": 2,
-    "passed": 8,
-    "pass_rate": "10.3%",
-    "gate2_block_rate": "2.6%",
+    "gate2_blocked": 10,
+    "passed": 24,
+    "pass_rate": "12.2%",
+    "gate2_block_rate": "5.1%",
     "gate2_samples": [
       "Tomra Systems ASA (TOMO.XC) Seasonal returns chart - Yahoo Finance UK",
-      "Veolia Environnement (VIE) Plans Calculator Rollout Across Multiple Regions in 2027 - TradingView"
+      "Veolia Environnement (VIE) Plans Calculator Rollout Across Multiple Regions in 2027 - TradingView",
+      "Tomra Systems ASA (TMRA.HM) Seasonal Returns Chart - Yahoo Finance - Yahoo! Finance Canada",
+      "Tomra Systems ASA (TOMO.XC) Seasonal returns chart - Yahoo Finance UK",
+      "Glencore exits New Caledonia nickel business - SWI swissinfo.ch"
     ],
     "alert": false
   },
   "llm_analysis": {
-    "summary": "2026-12-16 無回收產業相關事件。市場處於平靜狀態，無重大訊號。",
+    "summary": "今日共 8 則事件，焦點為嘉能可、WCN相關動態：「Radiant World Executive Admits Fabricating Glencore Email...」。主要關注主題為產業通用、財報、循環經濟政策，市場情緒中性。",
     "signals": [
       {
-        "text": "今日無重大異常訊號，產業動態平穩。",
-        "level": "green"
+        "text": "Radiant World Executive Admits Fabricating Glencore Emails - Bloomberg.com（財報）",
+        "level": "yellow"
       },
       {
-        "text": "建議持續監控後續發展動態。",
-        "level": "green"
+        "text": "Waste Connections Stock Is Down 12%—Has the Market Created a Buying Opportuni...（財報、產業通用）",
+        "level": "yellow"
       }
     ]
   },

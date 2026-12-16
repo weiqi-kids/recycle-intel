@@ -4,7 +4,7 @@
     "start": "2026-12-10",
     "end": "2026-12-16"
   },
-  "generated_at": "2026-12-16T03:25:08.630712Z",
+  "generated_at": "2026-12-16T18:37:13.006022Z",
   "highlights": [
     {
       "rank": 1,
@@ -18,27 +18,27 @@
   "anomalies_7d": [],
   "topic_7d_summary": {
     "earnings": {
-      "this_week": 3,
+      "this_week": 6,
       "last_week": 44,
-      "week_over_week_change": "-93%",
+      "week_over_week_change": "-86%",
       "sentiment_this_week": 0.0
     },
     "industry_general": {
-      "this_week": 5,
+      "this_week": 11,
       "last_week": 54,
-      "week_over_week_change": "-91%",
+      "week_over_week_change": "-80%",
       "sentiment_this_week": 0.0
     },
     "circular_economy_policy": {
-      "this_week": 1,
+      "this_week": 2,
       "last_week": 2,
-      "week_over_week_change": "-50%",
+      "week_over_week_change": "N/A",
       "sentiment_this_week": 0.0
     }
   },
   "company_7d_summary": {
     "glencore": {
-      "event_count": 3,
+      "event_count": 8,
       "sentiment_avg": 0.0,
       "rank": 1
     },
@@ -46,14 +46,19 @@
       "event_count": 1,
       "sentiment_avg": 0.0,
       "rank": 2
+    },
+    "waste_connections": {
+      "event_count": 1,
+      "sentiment_avg": 0.0,
+      "rank": 3
     }
   },
   "comparisons": {
     "vs_last_week": {
       "event_count": {
-        "this": 54,
+        "this": 70,
         "last": 115,
-        "change_pct": -53.0
+        "change_pct": -39.1
       }
     }
   },
@@ -80,26 +85,26 @@
     },
     {
       "date": "2026-12-14",
-      "event_count": 16,
+      "event_count": 18,
       "sentiment_avg": 0.06
     },
     {
       "date": "2026-12-15",
-      "event_count": 6,
-      "sentiment_avg": 0.08
+      "event_count": 12,
+      "sentiment_avg": 0.04
     },
     {
       "date": "2026-12-16",
-      "event_count": 0,
+      "event_count": 8,
       "sentiment_avg": 0.0
     }
   ],
   "llm_analysis": {
-    "summary": "本週（2026-12-10 ~ 2026-12-16）共 54 則事件，重點為「Glencore 'bullish' on zinc; targets 30% output ...」。事件量較上週減少，市場進入觀望階段。",
+    "summary": "本週（2026-12-10 ~ 2026-12-16）共 70 則事件，重點為「Glencore 'bullish' on zinc; targets 30% output ...」。事件量較上週減少，市場進入觀望階段。",
     "watchlist": [
       {
         "company": "嘉能可",
-        "reason": "本週出現 3 則相關事件，為高關注企業，動態頻繁。"
+        "reason": "本週出現 8 則相關事件，為高關注企業，動態頻繁。"
       }
     ]
   },

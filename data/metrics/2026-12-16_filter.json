@@ -1,13 +1,16 @@
 {
-  "total_raw": 157,
-  "dup_title": 79,
+  "total_raw": 412,
+  "dup_title": 216,
   "no_date": 0,
-  "too_old": 67,
+  "too_old": 161,
   "gate1_fail": 1,
-  "gate2_fail": 2,
-  "passed": 8,
+  "gate2_fail": 10,
+  "passed": 24,
   "gate2_samples": [
     "Tomra Systems ASA (TOMO.XC) Seasonal returns chart - Yahoo Finance UK",
-    "Veolia Environnement (VIE) Plans Calculator Rollout Across Multiple Regions in 2027 - TradingView"
+    "Veolia Environnement (VIE) Plans Calculator Rollout Across Multiple Regions in 2027 - TradingView",
+    "Tomra Systems ASA (TMRA.HM) Seasonal Returns Chart - Yahoo Finance - Yahoo! Finance Canada",
+    "Tomra Systems ASA (TOMO.XC) Seasonal returns chart - Yahoo Finance UK",
+    "Glencore exits New Caledonia nickel business - SWI swissinfo.ch"
   ]
 }
