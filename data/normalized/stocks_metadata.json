@@ -1,74 +1,74 @@
 {
   "tomra": {
     "earliest": "2000-01-03",
-    "latest": "2026-12-16",
-    "count": 6836,
+    "latest": "2026-12-17",
+    "count": 6837,
     "history_complete": true
   },
   "glencore": {
     "earliest": "2011-05-19",
-    "latest": "2026-12-16",
-    "count": 3935,
+    "latest": "2026-12-17",
+    "count": 3936,
     "history_complete": true
   },
   "waste_mgmt": {
     "earliest": "2000-01-03",
-    "latest": "2026-12-16",
-    "count": 6780,
+    "latest": "2026-12-17",
+    "count": 6781,
     "history_complete": true
   },
   "republic": {
     "earliest": "2000-01-03",
-    "latest": "2026-12-16",
-    "count": 6780,
+    "latest": "2026-12-17",
+    "count": 6781,
     "history_complete": true
   },
   "waste_connections": {
     "earliest": "2000-01-03",
-    "latest": "2026-12-16",
-    "count": 6780,
+    "latest": "2026-12-17",
+    "count": 6781,
     "history_complete": true
   },
   "umicore": {
     "earliest": "2000-01-04",
-    "latest": "2026-12-16",
-    "count": 6928,
+    "latest": "2026-12-17",
+    "count": 6929,
     "history_complete": true
   },
   "veolia": {
     "earliest": "2000-07-20",
-    "latest": "2026-12-16",
-    "count": 6784,
+    "latest": "2026-12-17",
+    "count": 6785,
     "history_complete": true
   },
   "aurubis": {
     "earliest": "2000-01-03",
-    "latest": "2026-12-16",
-    "count": 6890,
+    "latest": "2026-12-17",
+    "count": 6891,
     "history_complete": true
   },
   "boliden": {
     "earliest": "2001-12-05",
-    "latest": "2026-12-16",
-    "count": 6339,
+    "latest": "2026-12-17",
+    "count": 6340,
     "history_complete": true
   },
   "sims": {
     "earliest": "2000-01-03",
-    "latest": "2026-12-16",
-    "count": 6860,
+    "latest": "2026-12-17",
+    "count": 6861,
     "history_complete": true
   },
   "kunding": {
     "earliest": "2010-05-27",
-    "latest": "2026-12-16",
-    "count": 4052,
+    "latest": "2026-12-17",
+    "count": 4053,
     "history_complete": true
   },
   "abtc": {
     "earliest": "2016-02-24",
-    "latest": "2026-12-16",
-    "count": 2720,
+    "latest": "2026-12-17",
+    "count": 2721,
     "history_complete": true
   }
 }
