@@ -1,5 +1,25 @@
 [
   {
+    "id": "glencore-2026-12-18-001",
+    "date": "2026-12-18",
+    "companies": [
+      "glencore"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Glencore has unfinished business with Rio - MiningMX",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMigwFBVV95cUxNWVVMc29MU0VFRVFxX3plZ2hkUFF4SHhPblYydFJCOWFINkxVRmFuTjg5MnJlMTN2WFV4NkxVa3Izdmw2cE5lVFZpd2tUM3dPTTBCRWJEaGM5R3dxbHpHQzFfQko1djdrSkllcDl1RW",
+    "sources": [
+      {
+        "name": "glencore",
+        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNWVVMc29MU0VFRVFxX3plZ2hkUFF4SHhPblYydFJCOWFINkxVRmFuTjg5MnJlMTN2WFV4NkxVa3Izdmw2cE5lVFZpd2tUM3dPTTBCRWJEaGM5R3dxbHpHQzFfQko1djdrSkllcDl1RWtvRVBFYzY3UFZtSk1UdVNvb2twaw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
     "id": "tomra-2026-12-17-001",
     "date": "2026-12-17",
     "companies": [
@@ -179,6 +199,139 @@
       {
         "name": "google_news_battery_recycling",
         "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNd3pRTXNXVzlxMlJydm5jMVpVWm9DOU5DTUpjdE5TMFdoWXQ2U0VTT2NEcV9UNV9KOE5vYnBfdW9KSHdxQ21UMWdvWWJlNDJtMnhaTjVGSDBXZXhvNVdPXzN0bTRlOTk5RDBiaDdQV2dzVWo4S0ZlYlpONTdBTXZidWVNNWhaVWhrR21zU21zYjUzbTVLekViNm52MjBTYzZ4SWduWVF5MFc1bmlnTkQ2UEx0SEc1X01Sb3FVUkVHZEZ1VW9qRG1RQmxXdkVDMXVNWlB0U2N0TldjWDVFM08tR2lJaWUyN1FBQkRJZFFac0LSAfYBQVVfeXFMT0FUSTk4QWg0UE9VNWlXb1VfRFM1NUpGYWx1bTVCbnVOTHExTFBIZW9jVUZhYXJ1c2E4OE1jVVVzTk1Ja2NKWlh6R0dLWGpzdUFjM2FuMUFnVmgyYmRiZWxmdXctcE9LZ2JoRFFnODBna0M3c29GY2hqWThHcVFGWS13YmU1SV85QkNzM1J6aG9fcDZKeTMzdnJMX3QwNjBtaEd3MTRyY0o3WEp2NGc3RFlNRElXUDROdDRjTEZ3WUJPS0Viam95TlZsN2h1UlZ4MUZpck1fNDNvLVc5Z3BpWHFDZGUwbnpGVEM4MGVXd1JMMk1GZHBn?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "tomra-2026-12-17-010",
+    "date": "2026-12-17",
+    "companies": [
+      "tomra"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "TOMRA offloads mining division to Metso - Canadian Mining Journal",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiiwFBVV95cUxQek9BM2VKa3RmRUlTYzZkVDVFNHBJelM5NDNFMlFuRkZYSC1UanFWYmkzeXBFTzJmMWZZbDlGaE9URUNzV29lSHNJZl9yWkJWLTIzRnAwY2N2UTVOYVJxUTRNLTI3UmN0R1A4TjZROE",
+    "sources": [
+      {
+        "name": "tomra",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQek9BM2VKa3RmRUlTYzZkVDVFNHBJelM5NDNFMlFuRkZYSC1UanFWYmkzeXBFTzJmMWZZbDlGaE9URUNzV29lSHNJZl9yWkJWLTIzRnAwY2N2UTVOYVJxUTRNLTI3UmN0R1A4TjZROE1zcXNBSlRGOV90a3VOLWVRaWdSeWVDeTB4UHBn?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "glencore-2026-12-17-011",
+    "date": "2026-12-17",
+    "companies": [
+      "glencore"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Why I think Glencore could be the FTSE 100’s best beaten-down copper play of 2027 - The Twelfth Magpie",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMivwFBVV95cUxQTU5CbG40RnYwdm10NWNVaDlQN2llTkRScVhScE5kejczSHZlZG9oTEZiMV9OVDBXTktZcU1KSlV4bVNXZmstVlJ4TkNmRTZxeV9hdHdwNXRaUFBtQmdDRy11OFJnV2tidG5xdnJKRz",
+    "sources": [
+      {
+        "name": "glencore",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQTU5CbG40RnYwdm10NWNVaDlQN2llTkRScVhScE5kejczSHZlZG9oTEZiMV9OVDBXTktZcU1KSlV4bVNXZmstVlJ4TkNmRTZxeV9hdHdwNXRaUFBtQmdDRy11OFJnV2tidG5xdnJKRzdJNDRnb1drWTBVclVQb2ZyS2U2aXBBVUtuSHh3Mi1VRF9YajJXWGh3alo0d1Z6dVB2R0FtTzc0Njl3Y1Z5VWExYlRXWG8tWEVEaWZsLTZMMA?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-17-012",
+    "date": "2026-12-17",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Radiant World founder, facing fraud claims, says he will fight for ‘the truth’ - Global Trade Review (GTR)",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxNMm9oZUJEME9STW5fclBaa3NwY2dzUWV1NDJCa1p1OGJaTXpPZlZLRVBJdGltMDBHcDN4WGxyam9uazZwbzRIeWpSTUpWeUdiLUVRdk5kY2hmVjUydm56R2I4bW04TU5TWkJ6SkdtLV",
+    "sources": [
+      {
+        "name": "glencore",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNMm9oZUJEME9STW5fclBaa3NwY2dzUWV1NDJCa1p1OGJaTXpPZlZLRVBJdGltMDBHcDN4WGxyam9uazZwbzRIeWpSTUpWeUdiLUVRdk5kY2hmVjUydm56R2I4bW04TU5TWkJ6SkdtLVA2dUExZnkyX19rYUdaTlNNaXYtTFhBWkJQYi1ZSG9oWTRlZVdsOW9vaVVVVFdTU3RlWGF5Y2d4ZjJBS0ZLVU9yRFJn?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-17-013",
+    "date": "2026-12-17",
+    "companies": [],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "See the Wheels for Christmas Bicycle Giveaway 2026 - Gaston Gazette",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi3AFBVV95cUxQMVBNNEZaMFFPUnhFejJNYlZvbUdsTlZlU0x6ZlViMlJJdUhDaEpCQ3E4TWxiQnVJR09fQ21aOGpSWFdhMGI1ZWg4VW4yaVhPVVpObnNBdm4yVGJVemZmVFBDZ29nR295cS1XbmEta1",
+    "sources": [
+      {
+        "name": "waste_connections",
+        "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQMVBNNEZaMFFPUnhFejJNYlZvbUdsTlZlU0x6ZlViMlJJdUhDaEpCQ3E4TWxiQnVJR09fQ21aOGpSWFdhMGI1ZWg4VW4yaVhPVVpObnNBdm4yVGJVemZmVFBDZ29nR295cS1XbmEta1hxWFpnOUhRcnJCaUJrTG5RaDcxWUNTdXIwSjNNOWdLZndWY0wxMWo0cTI3SXh3c25jQklyY0doZ2NmVUNUelZTV0szaUZPd29TM2ZrcDFveksxQWpZek4zWXNJU2dKeTRjcHJ6RnlHWXlPX1FK?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "waste_connections-2026-12-17-014",
+    "date": "2026-12-17",
+    "companies": [
+      "waste_connections"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Wells Fargo raises Waste Connections price target to $211 - scanx.trade",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMirwFBVV95cUxPYW5fZkNFNGpaSGlkVUN1a0lucTNFQzRJNl9PWEN1ZGlrTk55S3ZyTUlIdGE1VjdKRDJXRVVMYVBqRmZGRDJMQlJjZkJQYW1fTFlCYmJ0T3NWX0ZWcW96SnRUUnhBcDI0R3pKRHRJZl",
+    "sources": [
+      {
+        "name": "waste_connections",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPYW5fZkNFNGpaSGlkVUN1a0lucTNFQzRJNl9PWEN1ZGlrTk55S3ZyTUlIdGE1VjdKRDJXRVVMYVBqRmZGRDJMQlJjZkJQYW1fTFlCYmJ0T3NWX0ZWcW96SnRUUnhBcDI0R3pKRHRJZl9obzFLVjdDNDhOTkhsYjZicFhFR0UwbGl6eXJjVWtlNzl6ZUZrNEh5LUc2eVNuU3hmdmd3LWhxQlhJN291X3J3?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-17-015",
+    "date": "2026-12-17",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Water bill passes House with recycling, compost, SWIFR grant provisions",
+    "summary": "<figure><div><img src=\"https://imgproxy.divecdn.com/mddzvggkpWzUACB6rSvz5zRbErNWfPFxhiX8jefabPY/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9JTUdfNjQyNC5qcGc=.webp\"/></div></figu",
+    "sources": [
+      {
+        "name": "waste_dive",
+        "url": "https://www.wastedive.com/news/water-bill-passes-house-recycling-compost-swifr-grant-provisions/886173/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-17-016",
+    "date": "2026-12-17",
+    "companies": [],
+    "topics": [
+      "circular_economy_policy",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Circular Economy Act: Europe must support circularity without creating needless costs and red tape - WindEurope",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMixAFBVV95cUxQbktBZnVubXJIZDJsVVVlQXJCM0JWQVdGRmlLY01IUzJCUmpsQlhHLXAtOVBDQV9lOXQyZncwT0VMMUgtRlZHalR0a3pWdWJXeFdVMXhac1pndVRHSzJvWTY3Z0kzRkdJeFh0aVVaNU",
+    "sources": [
+      {
+        "name": "google_news_recycling",
+        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQbktBZnVubXJIZDJsVVVlQXJCM0JWQVdGRmlLY01IUzJCUmpsQlhHLXAtOVBDQV9lOXQyZncwT0VMMUgtRlZHalR0a3pWdWJXeFdVMXhac1pndVRHSzJvWTY3Z0kzRkdJeFh0aVVaNUN4dERmOC13bVFJalNILWpWV1h3cldfaWthX0VESkNaUWFzbndfem83SjZvLUk4MVE4SjltM0FhY2pZeGE2V1pzTUc2TlYxMmpVR1d3T3U0MTFjQy14?oc=5",
         "type": "rss"
       }
     ]
@@ -419,6 +572,47 @@
       {
         "name": "abtc",
         "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE40LUtEMFg5cTNTX292SW1GdERXNDF0Wl9MQ204WTdNbTdfblJ4cXpmV3VxQzlTYlkzNk5rOWVlaEJUQ21qMlhGc1NoWVZlcThNaTZHNUhGQW8xZ0dLSVpRU1Rjb0JMeVRZ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "glencore-2026-12-16-013",
+    "date": "2026-12-16",
+    "companies": [
+      "glencore"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Radiant World Executive Admits Fabricating Glencore Emails - Bloomberg",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxPZUQ3YzlCdDB0V0xKUlU4Zi1iQ1ZsbG05Q1o3ektIX3h6MkJRd0dNUENDQl9KN25vbnctcld4NHd1TkN0RzN2ODdOdGJ1RnQ4X3Nqc1JES0JPWEZRT3l4SkIza29COU1ic01yTmcycX",
+    "sources": [
+      {
+        "name": "glencore",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPZUQ3YzlCdDB0V0xKUlU4Zi1iQ1ZsbG05Q1o3ektIX3h6MkJRd0dNUENDQl9KN25vbnctcld4NHd1TkN0RzN2ODdOdGJ1RnQ4X3Nqc1JES0JPWEZRT3l4SkIza29COU1ic01yTmcycXpUcFowSXFIT21yWC1jSl9LczZVaUthclZhcVdSd3UwakVuMTRUUnA1cy1mcHhDT1NsX2w1ZUlHNFB4MWFQd3NvVXhsaTQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "aurubis-2026-12-16-014",
+    "date": "2026-12-16",
+    "companies": [
+      "aurubis"
+    ],
+    "topics": [
+      "earnings",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Aurubis Pushes Richmond Recycling Smelter Ramp-up to H2 2028 - Shanghai Metals Market",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi0AFBVV95cUxPWS01QVh0Sml1RzVzQWxON3dEX3E5WGQ1aDBkbm9yTzRtdjRkamNWZkg0bTRLX0ZsaldjUS14VHQtNXZlSEEyRTk1YU1kbTZveU5QTE5FeEkyeFczdVhIc1VzdklqbzFGRzRZd1plem",
+    "sources": [
+      {
+        "name": "aurubis",
+        "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPWS01QVh0Sml1RzVzQWxON3dEX3E5WGQ1aDBkbm9yTzRtdjRkamNWZkg0bTRLX0ZsaldjUS14VHQtNXZlSEEyRTk1YU1kbTZveU5QTE5FeEkyeFczdVhIc1VzdklqbzFGRzRZd1plem5nUmVOamdySUpjZ3JzTUpvLTFsZUpRX3BZV1IyaGdOXzRyMmlNZXRCNmREVnhwODNMelQwVDI4YnBFTUdDLVZsZ3phanNYWnJRSlRzQlZRVzlQdzVHQWtDYzZYR3ZzUnM1?oc=5",
         "type": "rss"
       }
     ]
@@ -702,6 +896,47 @@
       {
         "name": "google_news_battery_recycling",
         "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPOFJpWG1CVXgyT2p3d0FGZGlFbTczTzVJNWZyZ2RULTNKLUQtS1NOY1plcFJXUklrTERlTUM5QzNNTzBabl9ubk5ncTViUjB0THBieTVERGpiRTdtVEREVGtIQ2pfUkRHNXF5eFNFOTY2THJhWEFTeXhSTWNKRnljRm9LczVIUXA4M0tZZE5HdXpySjFHNXFzc2hjTHVlMDBONm04Wk0xNmw0VjM2UjdlQnp3?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "glencore-2026-12-15-015",
+    "date": "2026-12-15",
+    "companies": [
+      "glencore"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Radiant World Founder Blames Glencore for ‘Unusual’ Document Trail - Bloomberg",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMitgFBVV95cUxPMl9hcFlybXZOUGhmN29hVVBjUDdyUlJBOHVpWUk0MHdyV1IxZjFQNTRoVGVVUllmWHlFS194THctV0d1elZicWtsMWZtc3lQeFhKdGpaWFZTNXhpMWxybjlpTnV3Q29uLXpoRmhZTz",
+    "sources": [
+      {
+        "name": "glencore",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPMl9hcFlybXZOUGhmN29hVVBjUDdyUlJBOHVpWUk0MHdyV1IxZjFQNTRoVGVVUllmWHlFS194THctV0d1elZicWtsMWZtc3lQeFhKdGpaWFZTNXhpMWxybjlpTnV3Q29uLXpoRmhZTzNqTGtzS2p2dkNYdVhHOFQ5bHlZU2JmSERaLWs0c1pMeFpWcGI0czRGRnN1Q2dvNV90c1VfcTJ5bjNDZjRPMWVvYzlzY2llUQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "waste_connections-2026-12-15-016",
+    "date": "2026-12-15",
+    "companies": [
+      "waste_connections"
+    ],
+    "topics": [
+      "earnings",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Goldman Sachs Maintains Waste Connections(WCN.US) With Hold Rating, Maintains Target Price $190 - Moomoo",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiugFBVV95cUxPWENDcC1DNG1HOFlLaFptRnZpOHJNTDhVeGpmazhMOXVqZTRvN3EwdDJpd2lIakNjVEVWYUJNOUZfc3JINkQ4enl0RFVabmloSGdjR0ZDNVdfYjJScm5VSUxnZFBSZTZjUlJfTk5Ucz",
+    "sources": [
+      {
+        "name": "waste_connections",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPWENDcC1DNG1HOFlLaFptRnZpOHJNTDhVeGpmazhMOXVqZTRvN3EwdDJpd2lIakNjVEVWYUJNOUZfc3JINkQ4enl0RFVabmloSGdjR0ZDNVdfYjJScm5VSUxnZFBSZTZjUlJfTk5UczNaZkJVM0RrUk9maEJYQ09nMk5rT2R6OHMyX3Jpd3IxTXMtZFVoVU02TFZ0dzZuNVJraEhUQm9uRXhGcFdvNHpwdmlYb3ZoWnFEMnc?oc=5",
         "type": "rss"
       }
     ]
@@ -1075,6 +1310,27 @@
     ],
     "impact": "neutral",
     "title": "Waste Connections, Inc.(NYSE: WCN) added to Russell 1000 Index - www.marketscreener.com",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxNTkJ0MDdPdjdsN0tlekJzZWI5N3JPOEZKV2FZOWVnMDhteTFPNXpYMEZtenA3OU8zSjBQc2ZrRG9JcHp2cEtveG44TW9OMnVZWDVkcWMtMUZUYy1mVkJid051WmRjM0ZxX2ZNb1Rnak",
+    "sources": [
+      {
+        "name": "waste_connections",
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNTkJ0MDdPdjdsN0tlekJzZWI5N3JPOEZKV2FZOWVnMDhteTFPNXpYMEZtenA3OU8zSjBQc2ZrRG9JcHp2cEtveG44TW9OMnVZWDVkcWMtMUZUYy1mVkJid051WmRjM0ZxX2ZNb1RnaklJUWVQQS1RYS1aR1VTOEVQUkFETU9FNkZWMVJSOHlQMkdxQ3hYUHRIUXpxNzVhUVd1OXp5ZDdCX0FhdFBPcDJUQw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "waste_connections-2026-12-14-020",
+    "date": "2026-12-14",
+    "companies": [
+      "waste_connections"
+    ],
+    "topics": [
+      "earnings",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Waste Connections, Inc.(NYSE: WCN) added to Russell 1000 Index - marketscreener.com",
     "summary": "<a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxNTkJ0MDdPdjdsN0tlekJzZWI5N3JPOEZKV2FZOWVnMDhteTFPNXpYMEZtenA3OU8zSjBQc2ZrRG9JcHp2cEtveG44TW9OMnVZWDVkcWMtMUZUYy1mVkJid051WmRjM0ZxX2ZNb1Rnak",
     "sources": [
       {
