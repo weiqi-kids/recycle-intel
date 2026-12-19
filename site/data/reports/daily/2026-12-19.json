@@ -1,0 +1,129 @@
+{
+  "date": "2026-12-19",
+  "generated_at": "2026-12-19T13:47:44.075751Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "waste_connections-2026-12-19-001",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Waste Connections volunteers at Marble Creek - Hello Woodlands",
+      "companies": [
+        "waste_connections"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNNUxRM1FwUUlxeXp1Mk1DelIyWWhqaXZ6ajR1UmhsbWpGNUk1amFuVUdEbi1wZVl2TGQtUFE2UUxUaUR2RWVYREgwZEFETHU2dWxWTUJpekRGVjU1YmRTa2dnbjdHaEFPZGJNLTdHUEV6bnlLeVZOVkF3QWI4S1VQeXJTNDhzUEVhMFk3RkNnVDJVTERMRVptT0tHVjZIQkViTU1xM3BMX1RWT243OTVYOFpsdXR1Rlc3LXNmLVM0UXBXeDJuOXR4TmRjYw?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "unknown-2026-12-19-002",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "EU Circular Economy Act targets recycled materials and textile waste recovery - Textile Today",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "circular_economy_policy",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTmo1bGZsUk1OcjRSYXNzLS1SUEhqX2tneTBoSFNVM1lRdTYtcGlMMGswS2FhanpNMURvVlQySHE0TXFWZVgtRnVGbkZucUNuTVdBN1pFbXJIaFZmRGZteE9zcEZKdEhsRjlkR2VXTFBUeGkyWFV6dF9jeWJNNlJPYlJVNk9pVy1uNm9tTlgtenlNQnE2RmJPN1VaRmNLNFFfeVA1RjdXZ1NCbEM2ckE?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "industry_general": {
+      "today": 2,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "circular_economy_policy": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 2,
+    "sentiment_distribution": {
+      "positive": 0,
+      "neutral": 2,
+      "negative": 0
+    },
+    "top_companies": [
+      {
+        "id": "waste_connections",
+        "count": 1
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "industry_general",
+        "count": 2
+      },
+      {
+        "id": "circular_economy_policy",
+        "count": 1
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 257,
+    "dup_title": 146,
+    "too_old": 93,
+    "gate1_blocked": 1,
+    "gate2_blocked": 7,
+    "passed": 10,
+    "pass_rate": "9.0%",
+    "gate2_block_rate": "6.3%",
+    "gate2_samples": [
+      "Tomra Systems ASA (TMRA.HM) Seasonal Returns Chart - Yahoo Finance - Yahoo! Finance Canada",
+      "Tomra Systems ASA (TOMO.XC) Seasonal returns chart - Yahoo Finance UK",
+      "What’s next for the Glencore share price? - Yahoo Finance UK",
+      "Veolia Environnement (VIE) Plans Calculator Rollout Across Multiple Regions in 2027 - TradingView",
+      "Farm bill takes on bioplastics labeling standards"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 2 則事件，焦點為WCN相關動態：「Waste Connections volunteers at Marble Creek - Hello Wood...」。主要關注主題為產業通用、循環經濟政策，市場情緒中性。",
+    "signals": [
+      {
+        "text": "Waste Connections volunteers at Marble Creek - Hello Woodlands（產業通用）",
+        "level": "green"
+      },
+      {
+        "text": "EU Circular Economy Act targets recycled materials and textile waste recovery...（循環經濟政策、產業通用）",
+        "level": "green"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}

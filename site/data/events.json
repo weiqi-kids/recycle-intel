@@ -1,5 +1,44 @@
 [
   {
+    "id": "waste_connections-2026-12-19-001",
+    "date": "2026-12-19",
+    "companies": [
+      "waste_connections"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Waste Connections volunteers at Marble Creek - Hello Woodlands",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiywFBVV95cUxNNUxRM1FwUUlxeXp1Mk1DelIyWWhqaXZ6ajR1UmhsbWpGNUk1amFuVUdEbi1wZVl2TGQtUFE2UUxUaUR2RWVYREgwZEFETHU2dWxWTUJpekRGVjU1YmRTa2dnbjdHaEFPZGJNLTdHUE",
+    "sources": [
+      {
+        "name": "waste_connections",
+        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNNUxRM1FwUUlxeXp1Mk1DelIyWWhqaXZ6ajR1UmhsbWpGNUk1amFuVUdEbi1wZVl2TGQtUFE2UUxUaUR2RWVYREgwZEFETHU2dWxWTUJpekRGVjU1YmRTa2dnbjdHaEFPZGJNLTdHUEV6bnlLeVZOVkF3QWI4S1VQeXJTNDhzUEVhMFk3RkNnVDJVTERMRVptT0tHVjZIQkViTU1xM3BMX1RWT243OTVYOFpsdXR1Rlc3LXNmLVM0UXBXeDJuOXR4TmRjYw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-19-002",
+    "date": "2026-12-19",
+    "companies": [],
+    "topics": [
+      "circular_economy_policy",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "EU Circular Economy Act targets recycled materials and textile waste recovery - Textile Today",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMirgFBVV95cUxNTmo1bGZsUk1OcjRSYXNzLS1SUEhqX2tneTBoSFNVM1lRdTYtcGlMMGswS2FhanpNMURvVlQySHE0TXFWZVgtRnVGbkZucUNuTVdBN1pFbXJIaFZmRGZteE9zcEZKdEhsRjlkR2VXTF",
+    "sources": [
+      {
+        "name": "google_news_recycling",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTmo1bGZsUk1OcjRSYXNzLS1SUEhqX2tneTBoSFNVM1lRdTYtcGlMMGswS2FhanpNMURvVlQySHE0TXFWZVgtRnVGbkZucUNuTVdBN1pFbXJIaFZmRGZteE9zcEZKdEhsRjlkR2VXTFBUeGkyWFV6dF9jeWJNNlJPYlJVNk9pVy1uNm9tTlgtenlNQnE2RmJPN1VaRmNLNFFfeVA1RjdXZ1NCbEM2ckE?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
     "id": "glencore-2026-12-18-001",
     "date": "2026-12-18",
     "companies": [
@@ -15,6 +54,85 @@
       {
         "name": "glencore",
         "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNWVVMc29MU0VFRVFxX3plZ2hkUFF4SHhPblYydFJCOWFINkxVRmFuTjg5MnJlMTN2WFV4NkxVa3Izdmw2cE5lVFZpd2tUM3dPTTBCRWJEaGM5R3dxbHpHQzFfQko1djdrSkllcDl1RWtvRVBFYzY3UFZtSk1UdVNvb2twaw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "tomra-2026-12-18-002",
+    "date": "2026-12-18",
+    "companies": [
+      "tomra"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Tomra Systems ASA (TOMO.XC) Seasonal returns chart - Yahoo Finance Australia",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZkFVX3lxTE5wcjdrb0o0SS1HNjRsNHIxa3BGTy1rc21jZzJHY2sxbmJ4TDJiRU9rSkF6WnRzcTBFeEpfMkZWMFVCRXh2N2Y1cmM2cTFaQ1FDcVBLN1Fwb19TNXFjNVFnYkdYdHlRdw?oc=5\" targe",
+    "sources": [
+      {
+        "name": "tomra",
+        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5wcjdrb0o0SS1HNjRsNHIxa3BGTy1rc21jZzJHY2sxbmJ4TDJiRU9rSkF6WnRzcTBFeEpfMkZWMFVCRXh2N2Y1cmM2cTFaQ1FDcVBLN1Fwb19TNXFjNVFnYkdYdHlRdw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "abtc-2026-12-18-003",
+    "date": "2026-12-18",
+    "companies": [
+      "abtc"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Asset turnover of American Battery Technology Co. – LSX:A3EGXN - TradingView",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxPQVotdnlGTEJTWUtoMTZKa3ZhSWtyYVFSWlVOV1htcTRkV1hOMkl0QW5XV0dxc0NpcC1fUmVXQTRHLWdmam5mV0psUncwZEUxUVdaanpLVzh0bk9zV3dpV2xxMjA1d2NZYWZDSTNIel",
+    "sources": [
+      {
+        "name": "abtc",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPQVotdnlGTEJTWUtoMTZKa3ZhSWtyYVFSWlVOV1htcTRkV1hOMkl0QW5XV0dxc0NpcC1fUmVXQTRHLWdmam5mV0psUncwZEUxUVdaanpLVzh0bk9zV3dpV2xxMjA1d2NZYWZDSTNIelJfQ0xJR3ZDanVXdHoxUDdtd2hCMXZCejZ3Nkc0UDZiTmt4TjNPQVRCVlVzYw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "abtc-2026-12-18-004",
+    "date": "2026-12-18",
+    "companies": [
+      "abtc"
+    ],
+    "topics": [
+      "earnings",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "American Battery Technology Co. Earnings and Revenue – LSX:A3EGXN - TradingView",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxNdl9SLXVzd2d1R1JMZVpFa1Y3YXF5TjJsYUJabjVLbHgxQ0xqS3BTYXFXdzhPSUZTaEg0TTI3Qng0b2FpUlRLckdseEh0UlI4NkRmYzB3V05IaUFobVA0Nm5pSjBuZTFybU43UVAyaD",
+    "sources": [
+      {
+        "name": "abtc",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNdl9SLXVzd2d1R1JMZVpFa1Y3YXF5TjJsYUJabjVLbHgxQ0xqS3BTYXFXdzhPSUZTaEg0TTI3Qng0b2FpUlRLckdseEh0UlI4NkRmYzB3V05IaUFobVA0Nm5pSjBuZTFybU43UVAyaDJYYXhSVXBEaDlQMU5Qb3hUVnNWc3BSSGZCUFozTzJGMjFna04xeG42bDJUSVdYOTEwdFlvVlZjVEQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-18-005",
+    "date": "2026-12-18",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Waste industry-backed PFAS ‘passive receiver’ bill introduced in Congress",
+    "summary": "<figure><div><img src=\"https://imgproxy.divecdn.com/wfc4XND_ttMC42k54yce3Ko4uvR9eiDAwYWkp0UJEbU/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9jYXBpdG9sX2J1aWxkaW5nXy5qcGc=.webp\"/>",
+    "sources": [
+      {
+        "name": "waste_dive",
+        "url": "https://www.wastedive.com/news/waste-industry-backed-pfas-passive-receiver-bill-introduced-in-congress/886311/",
         "type": "rss"
       }
     ]
@@ -618,6 +736,45 @@
     ]
   },
   {
+    "id": "waste_connections-2026-12-16-015",
+    "date": "2026-12-16",
+    "companies": [
+      "waste_connections"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Waste Connections at AI in Waste Virtual Conference: AI push builds - Investing.com",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMivwFBVV95cUxQSWxYLUx0QVhkYzI2c2o5ZlRyUFBGSVpwZGZwb3ItbkxZY1JnNjFrb1QyZUszWTVhbGJMSm1oWjMxSVFZcmlWSGhrMERqTUEyRUF5UzRwQWE4MGFUbzBKN3VITi1XZGgxRnJZSVJSaU",
+    "sources": [
+      {
+        "name": "waste_connections",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQSWxYLUx0QVhkYzI2c2o5ZlRyUFBGSVpwZGZwb3ItbkxZY1JnNjFrb1QyZUszWTVhbGJMSm1oWjMxSVFZcmlWSGhrMERqTUEyRUF5UzRwQWE4MGFUbzBKN3VITi1XZGgxRnJZSVJSaURfenB1VmZOR0JOdFgxYW9raFRuUHNBU3dTWGF0ZjFaMVVTS2F6LUN6bnNOTEFQci1Zc3M1RVlIMWlMbFNkZkdhdWNUYXdiTUlZUU5ucXIzRQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-16-016",
+    "date": "2026-12-16",
+    "companies": [],
+    "topics": [
+      "circular_economy_policy",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Circular Economy Act: recycling industry calls for more ambition on demand - Ricicla News",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMixgFBVV95cUxNVmRRQVg5aWZSWHI0Rm5hbUVoUm11bUpmeERicUtMeFRfSWpEVGIzRmhDeHB4QndqT1hud0ROXzRlck1KZWxkdkllMUJzMFplbTNwaFJHWWEzYjYzc3hUaHJvYXR5aXF2M19mT2JqdH",
+    "sources": [
+      {
+        "name": "google_news_recycling",
+        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNVmRRQVg5aWZSWHI0Rm5hbUVoUm11bUpmeERicUtMeFRfSWpEVGIzRmhDeHB4QndqT1hud0ROXzRlck1KZWxkdkllMUJzMFplbTNwaFJHWWEzYjYzc3hUaHJvYXR5aXF2M19mT2JqdHdhY1hqN2w3NndLYko4WG1hNDM0UFRQRnF5UjRxYVc3aTRiTHlpMHpUWld0WGpQa1pybGgwY0g4SDNzaGMydjVLT2drUlJlQWRYZXpoaG5IWDF1UDB3eFE?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
     "id": "waste_connections-2026-12-15-001",
     "date": "2026-12-15",
     "companies": [
@@ -937,6 +1094,47 @@
       {
         "name": "waste_connections",
         "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPWENDcC1DNG1HOFlLaFptRnZpOHJNTDhVeGpmazhMOXVqZTRvN3EwdDJpd2lIakNjVEVWYUJNOUZfc3JINkQ4enl0RFVabmloSGdjR0ZDNVdfYjJScm5VSUxnZFBSZTZjUlJfTk5UczNaZkJVM0RrUk9maEJYQ09nMk5rT2R6OHMyX3Jpd3IxTXMtZFVoVU02TFZ0dzZuNVJraEhUQm9uRXhGcFdvNHpwdmlYb3ZoWnFEMnc?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "glencore-2026-12-15-017",
+    "date": "2026-12-15",
+    "companies": [
+      "glencore"
+    ],
+    "topics": [
+      "guidance",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "If copper demand's forecast to double by 2035, why are Glencore shares down 20% in 6 months? - The Twelfth Magpie",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMizAFBVV95cUxPSTA5UkM5RmFGMDN5bjEwb0ZnTFU5TXphZkdEb3BfZUZicmduMGRPbFRINFBycU5EMnZ6dXdzcjVxTG9yemNqekhtUFZaUGxIbkVwbktiR3UtRnVLTXBudXZ4WmZfSUJQYzQzbjFBY0",
+    "sources": [
+      {
+        "name": "glencore",
+        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPSTA5UkM5RmFGMDN5bjEwb0ZnTFU5TXphZkdEb3BfZUZicmduMGRPbFRINFBycU5EMnZ6dXdzcjVxTG9yemNqekhtUFZaUGxIbkVwbktiR3UtRnVLTXBudXZ4WmZfSUJQYzQzbjFBY0dkZ2lmeXFTMGFidWdPc2VwcUVGOVd2YW1yalR6VDBSRWRxZzdPb3FHVHBUMHBnYVlpYXRHWXo3dnlDUG55N3RRY2ozdkhzc1VjdlA5VEZoeFJJUEF0akh0T3dBQjM?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "veolia-2026-12-15-018",
+    "date": "2026-12-15",
+    "companies": [
+      "veolia"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Veolia Environnement SA (VIE.PA) stock price, news, quote and history - Yahoo Finance Singapore",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiVEFVX3lxTE1ZOVJvMGEyT2t6ZVowM1I2b09jenhiTVdLa2FEQjNSci1oTFRsczZobDlyTFpsTTZIdnV4cDVObXMyeFctTUZmMzIxY3BKYXVYUGVoWQ?oc=5\" target=\"_blank\">Veolia Enviro",
+    "sources": [
+      {
+        "name": "veolia",
+        "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1ZOVJvMGEyT2t6ZVowM1I2b09jenhiTVdLa2FEQjNSci1oTFRsczZobDlyTFpsTTZIdnV4cDVObXMyeFctTUZmMzIxY3BKYXVYUGVoWQ?oc=5",
         "type": "rss"
       }
     ]
