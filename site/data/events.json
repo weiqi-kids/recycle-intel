@@ -1,5 +1,26 @@
 [
   {
+    "id": "tomra-2026-12-20-001",
+    "date": "2026-12-20",
+    "companies": [
+      "tomra"
+    ],
+    "topics": [
+      "earnings",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Is Tomra Systems (OB:TOM) Undervalued After Its NSW Return And Earn Reappointment? - Yahoo Finance",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxNZEMtbnJHSW9pODVGM3hBcHVHV3V1RjdpQ1AweF9xQy0weHRYVGhHb3Y1M1JkVnZRNDFhVEpGckRtQ1VzVVdJazVrbTNYSUlaRkdCbnRKTFBWT0xEVEl6N0stdEZOakdwM0FYV0x4dX",
+    "sources": [
+      {
+        "name": "tomra",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZEMtbnJHSW9pODVGM3hBcHVHV3V1RjdpQ1AweF9xQy0weHRYVGhHb3Y1M1JkVnZRNDFhVEpGckRtQ1VzVVdJazVrbTNYSUlaRkdCbnRKTFBWT0xEVEl6N0stdEZOakdwM0FYV0x4dXdhYTZveEVTeDY1LWR6b05rM2xKd3hMdm9wbnVyQkU4ZWZRTnJwUVZxNE1XRi0wQQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
     "id": "waste_connections-2026-12-19-001",
     "date": "2026-12-19",
     "companies": [
@@ -133,6 +154,46 @@
       {
         "name": "waste_dive",
         "url": "https://www.wastedive.com/news/waste-industry-backed-pfas-passive-receiver-bill-introduced-in-congress/886311/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "glencore-2026-12-18-006",
+    "date": "2026-12-18",
+    "companies": [
+      "glencore"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Glencore Energy USA LLC to join Americas Naphtha -Physical MOC - S&P Global",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi7AFBVV95cUxNS1VTMF9CcldUQXBiQ2pVLS1vOHRnb2xQZ1g5NXhIWERKTEZyR05rSFFCemtHM0VEWFlqRVBRa1hxVG5rS0lSYVVnaS1uMGFUR2taeEdBV2U1NDRsN1JvT0RTZTAxeXBmd2lwSVZZNm",
+    "sources": [
+      {
+        "name": "glencore",
+        "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNS1VTMF9CcldUQXBiQ2pVLS1vOHRnb2xQZ1g5NXhIWERKTEZyR05rSFFCemtHM0VEWFlqRVBRa1hxVG5rS0lSYVVnaS1uMGFUR2taeEdBV2U1NDRsN1JvT0RTZTAxeXBmd2lwSVZZNm1RVjRYMmd2dXR1QktDcFp6cm1nZnRPU2JCdk9RRjg4Nm50aVNfQlZiamg5dWp0WThPTlBiTGptdmxQa3BMN18xQ3ZvalRLRUtJM0VGM19nRkwtVXFjd2ZROTJjb252d2RxSktsVjZwVE9EM2VIZzBkYzhVdUJVR1JrYkZQbg?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "abtc-2026-12-18-007",
+    "date": "2026-12-18",
+    "companies": [
+      "abtc"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Net income before discontinued operations of American Battery Technology Co. – LSX:A3EGXN - TradingView",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxNOVJ2S0otWlJkSWJVY1FfeVA4QmJ2alBteGV0NnVTdlhxRENLUmw0Z29wc3RoZWE2b1ExZm5YcG5BcHcya3pNTWhDN0FVbGFRRnp1UllzZlRHamdLVzdCX1lUOTJBWTJ1QWZVaHVCSG",
+    "sources": [
+      {
+        "name": "abtc",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNOVJ2S0otWlJkSWJVY1FfeVA4QmJ2alBteGV0NnVTdlhxRENLUmw0Z29wc3RoZWE2b1ExZm5YcG5BcHcya3pNTWhDN0FVbGFRRnp1UllzZlRHamdLVzdCX1lUOTJBWTJ1QWZVaHVCSG5ObURjU1RKcTdnNS00d1hua2hHLVBvQTB1ZXVYQm1HS3NyMFJDRjdobzZiMDdxc3ByTXc?oc=5",
         "type": "rss"
       }
     ]
@@ -770,6 +831,45 @@
       {
         "name": "google_news_recycling",
         "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNVmRRQVg5aWZSWHI0Rm5hbUVoUm11bUpmeERicUtMeFRfSWpEVGIzRmhDeHB4QndqT1hud0ROXzRlck1KZWxkdkllMUJzMFplbTNwaFJHWWEzYjYzc3hUaHJvYXR5aXF2M19mT2JqdHdhY1hqN2w3NndLYko4WG1hNDM0UFRQRnF5UjRxYVc3aTRiTHlpMHpUWld0WGpQa1pybGgwY0g4SDNzaGMydjVLT2drUlJlQWRYZXpoaG5IWDF1UDB3eFE?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "glencore-2026-12-16-017",
+    "date": "2026-12-16",
+    "companies": [
+      "glencore"
+    ],
+    "topics": [
+      "earnings",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "New Caledonia’s Koniambo Nickel has four bidders to replace Glencore, owner says - Kitco",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMivgFBVV95cUxOTVRxbWxnbWFGMHEwb0FhWHU3MXpZT1VIZ2tHQlJHN0lCdFpYWURXa0Npb1VBNlZCRjc5NWVVd2xuN1diZzZ1RlZGSVljeXE0WEVhTk51RFdmb0NPT29KQmQyQzdxOXJ2aklCRm0yVU",
+    "sources": [
+      {
+        "name": "glencore",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOTVRxbWxnbWFGMHEwb0FhWHU3MXpZT1VIZ2tHQlJHN0lCdFpYWURXa0Npb1VBNlZCRjc5NWVVd2xuN1diZzZ1RlZGSVljeXE0WEVhTk51RFdmb0NPT29KQmQyQzdxOXJ2aklCRm0yVUFlYURHR2tySWFnQjg1cWpCaEZWVlJhT1UwcElzZVpwVlJWRlhvUnQ2dndXNkEwYmFTdFc2Y3JoMWFhelRhRnNRMDdya1M5cVpuOUEtYUt3?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-16-018",
+    "date": "2026-12-16",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Chiquita Canyon Landfill, Castaic, CA - U.S. Environmental Protection Agency (.gov)",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTE0yOVp6T1NxOVJGUzJPb01pVlhXdy1OZzJfZmlpYzNSZHZMazFIWDVkd0U1VnNDaWZLdDJUaTlsSGxLRnhyNkFSTnNvb1F5SjdJdkpRNk1MY3V5dTA?oc=5\" target=\"_blank\">Chiq",
+    "sources": [
+      {
+        "name": "waste_connections",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0yOVp6T1NxOVJGUzJPb01pVlhXdy1OZzJfZmlpYzNSZHZMazFIWDVkd0U1VnNDaWZLdDJUaTlsSGxLRnhyNkFSTnNvb1F5SjdJdkpRNk1MY3V5dTA?oc=5",
         "type": "rss"
       }
     ]

@@ -1,0 +1,15 @@
+{
+  "total_raw": 178,
+  "dup_title": 108,
+  "no_date": 0,
+  "too_old": 60,
+  "gate1_fail": 1,
+  "gate2_fail": 4,
+  "passed": 5,
+  "gate2_samples": [
+    "Tomra Systems ASA (TMRA.HM) Seasonal Returns Chart - Yahoo Finance - Yahoo! Finance Canada",
+    "Farm bill takes on bioplastics labeling standards",
+    "Ohio MRF plans on hold after negotiations terminated with Balcones",
+    "Congress passes farm bill with organics provisions, millions in funding"
+  ]
+}
