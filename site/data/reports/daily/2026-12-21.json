@@ -1,0 +1,238 @@
+{
+  "date": "2026-12-21",
+  "generated_at": "2026-12-21T17:30:12.846311Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "sims-2026-12-21-006",
+      "importance_score": 0.9,
+      "importance_reasons": [
+        "涉及財報",
+        "情緒極端"
+      ],
+      "title": "Sims Limited (ASX: SGM) Slides 3.22 Per Cent To Lead Benchmark Index Decliners In Early Trade - International Business Times Australia",
+      "companies": [
+        "sims"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "negative",
+        "score": -1.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQR1RkaTNHUV9acFVELUxMWkp6QTgxWHBtLXA3enNUbU5LQTJiSzlRcmNuc05aMFlCUUc3YlBTU1dPc2FwRS0yVU9vd1pVZDFwenZ0TGlXb2FpbXhGckp5d1VSd1hTaTZTZGhlektpdzVhQ3IzbnFZT2RmTndwbUxDRGpR?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "glencore-2026-12-21-003",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Glencore shares are forecast to rocket 45% – is this the ultimate 2027 recovery stock? - Yahoo Finance UK",
+      "companies": [
+        "glencore"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings",
+        "guidance",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQdGJNQkVpNVE4eklEY3NKdDJfbmdya2lqYUNjRlVSOG9BQ3JNVTVSeXhXekR1cURwOUlWVTVRRmJiWVM4TnpnU0NLU1NpbGhnY3JPUUNYTWpaa04yNVl5NEo1TVRSbEFISHJoS3Q3SzRpSTVIVzNCSVVLazk5OWZ2NkFtUHpXMkNsR0Jv?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "glencore-2026-12-21-004",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Weekly Recap: Glencore denies executive approval of fake emails and cedes 49% Koniambo stake - TradingView",
+      "companies": [
+        "glencore"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNc1FsWFBBcGxvR05WZkFUb0Y1U3lDLW00dkUxOGdsNjFPbU15WE1QS1ZxX053MnV6UDJ4c1N5SERTOUxQS01WWDNBZ1FsbVpOUEtOd1Nxb1RNaEp5WUk2UWhXTDc3TEtPNGg1OE56dkE1aUhpYi04VmJPQ2xOaUNmQllKekxBM2hWeHFITV96eUZsVkk1aHlDVXhTSFlpM2RPVGlnMnpPLWtxTUtoZHBkT0Q1bFBrazk0VGhYRHh5SWE0RTE2MVpEdVE2RHFUN0ZCUDM1S2VtQ0RfOHdPQnJ6VTNOSjJCNms?oc=5"
+    },
+    {
+      "rank": 4,
+      "event_id": "abtc-2026-12-21-007",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "American Battery Technology Company(NasdaqCM:ABAT) dropped from S&P/TSX Global Mining Index - www.marketscreener.com",
+      "companies": [
+        "abtc"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPeEdiRlVtSXl5c1MtaWE4THFKeXM2cUlfdG5uSmhXSWstS2dmZ3R4Y1RJd1BVakxwejZZWVFQNmQ4aTVpY0dzNVJkUTVjbE9VWURzZmpiNGw2YzF0TGxPcV80VFo3X0VGZEZPSFRrazFGTWxacHNpZzU0LS0yZ0hvZE1Db3AtUHYyRHhUcDBTSTlpakR1MFRKZzJWa05GQkpCV3ktVW1fSzdTbHhuanFPdTlMTGVwcWZHVm9VemxOTWJ0QV9KakMtNmV5MGpnU1JIVllJWTZmNzZHWjQ?oc=5"
+    },
+    {
+      "rank": 5,
+      "event_id": "tomra-2026-12-21-001",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Weekly Recap: Metso agrees to acquire TOMRA Mining and is selected for Pilgangoora project - TradingView",
+      "companies": [
+        "tomra"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNZzBUTy1DNDl1bzBId0ItUzhiZmU1OUdIa1YwZW5wVGdkRk1PMHpuMjh4Qm5CQV9NbHpsMThCcHJmQWd4RGlVVXhuUEdQdW40ZWRhRFBGR3prUFh0T3pvSGhGX0dmU2F0SXBVQWhxZGdUQnBETEpnd0lUQk9PWV8tZXRjTV9QTk85VzdZdW5jRk9ZM2RMZTluWDVIMWM1X2E4SmNTdWRydjZwN3JUQlQ5OFVmMFA0V2tTS1daSU5MZmtTZzdGbXBydm01TTJQU0V4ZnhSaDNaRmRobW0wN2QyNVJIRE9UUQ?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "industry_general": {
+      "today": 6,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "earnings": {
+      "today": 4,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": -0.25,
+      "sentiment_7d_avg": null
+    },
+    "guidance": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 8,
+    "sentiment_distribution": {
+      "positive": 0,
+      "neutral": 7,
+      "negative": 1
+    },
+    "top_companies": [
+      {
+        "id": "tomra",
+        "count": 2
+      },
+      {
+        "id": "glencore",
+        "count": 2
+      },
+      {
+        "id": "waste_connections",
+        "count": 1
+      },
+      {
+        "id": "sims",
+        "count": 1
+      },
+      {
+        "id": "abtc",
+        "count": 1
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "industry_general",
+        "count": 6
+      },
+      {
+        "id": "earnings",
+        "count": 4
+      },
+      {
+        "id": "guidance",
+        "count": 1
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 255,
+    "dup_title": 134,
+    "too_old": 95,
+    "gate1_blocked": 1,
+    "gate2_blocked": 11,
+    "passed": 14,
+    "pass_rate": "11.6%",
+    "gate2_block_rate": "9.1%",
+    "gate2_samples": [
+      "Tomra Systems ASA (TMRA.HM) Seasonal Returns Chart - Yahoo Finance - Yahoo! Finance Canada",
+      "Glencore: Better Marketing, Lower Debt, But Limited Upside (OTCMKTS:GLCNF) - Seeking Alpha",
+      "Citigroup Trims Glencore PT, Affirms Buy Rating - www.marketscreener.com",
+      "Glencore's Boeing 737-200s - Supporting a remote mine in the north of Canada - Key Aero",
+      "What’s next for the Glencore share price? - Yahoo Finance UK"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 8 則事件，焦點為陶朗、嘉能可、WCN相關動態：「Sims Limited (ASX: SGM) Slides 3.22 Per Cent To Lead Benc...」。整體情緒偏負面，需留意潛在風險。",
+    "signals": [
+      {
+        "text": "Sims Limited (ASX: SGM) Slides 3.22 Per Cent To Lead Benchmark Index Decliner...（財報）",
+        "level": "red"
+      },
+      {
+        "text": "Glencore shares are forecast to rocket 45% – is this the ultimate 2027 recove...（財報、展望、產業通用）",
+        "level": "yellow"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}
