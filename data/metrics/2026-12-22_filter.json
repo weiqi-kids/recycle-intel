@@ -1,0 +1,16 @@
+{
+  "total_raw": 256,
+  "dup_title": 130,
+  "no_date": 0,
+  "too_old": 96,
+  "gate1_fail": 2,
+  "gate2_fail": 10,
+  "passed": 18,
+  "gate2_samples": [
+    "Tomra Systems ASA (TMR0.F) Seasonal Returns Chart - Yahoo Finance - Yahoo! Finance Canada",
+    "Glencore: Better Marketing, Lower Debt, But Limited Upside (OTCMKTS:GLCNF) - Seeking Alpha",
+    "Glencore's Boeing 737-200s - Supporting a remote mine in the north of Canada - Key Aero",
+    "Citigroup Trims Glencore PT, Affirms Buy Rating - www.marketscreener.com",
+    "VEOEF - Veolia Environnement | News - OTC Markets"
+  ]
+}
