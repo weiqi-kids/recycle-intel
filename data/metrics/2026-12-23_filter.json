@@ -1,0 +1,16 @@
+{
+  "total_raw": 257,
+  "dup_title": 148,
+  "no_date": 0,
+  "too_old": 89,
+  "gate1_fail": 0,
+  "gate2_fail": 7,
+  "passed": 13,
+  "gate2_samples": [
+    "Tomra Systems ASA (TMR0.F) Seasonal Returns Chart - Yahoo Finance - Yahoo! Finance Canada",
+    "Glencore: Better Marketing, Lower Debt, But Limited Upside (OTCMKTS:GLCNF) - Seeking Alpha",
+    "VEOEF - Veolia Environnement | News - OTC Markets",
+    "Veolia Environnement SA (VVD.MU) Seasonal Returns Chart - Yahoo Finance - Yahoo! Finance Canada",
+    "Sims Limited Subject to Substantial Holder Notice as RBC and Yarra Capital Disclose Ordinary Share M"
+  ]
+}
