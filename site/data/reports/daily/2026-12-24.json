@@ -1,0 +1,158 @@
+{
+  "date": "2026-12-24",
+  "generated_at": "2026-12-24T15:21:25.384601Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "glencore-2026-12-24-001",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Ownership of logistics firm Access World reverts to Glencore, sources say - Reuters",
+      "companies": [
+        "glencore"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOM3BXWU56ZVdOd0tXN3BUUldUZFpyZzdZOVhhcE5YOHg1RGtMc2RkTXhqLU11bTktRDZMQmE4akNUTWIwbkRFVzZTekRzSHJ0RWh2UmppWmhudklwY1ByQ1RCMGRtYmZrcjRjc3dJTVJweEpYaUNjZUZBUkI5WFdqUUoxMExHbzI3Ujc3MnF1bEJCdG9QdzZZcV9oQ1UxejhjYmQ3bkp5dlJfenpaNlhOdnJBaWhWMW93RmJmYUotdw?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "glencore-2026-12-24-003",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Glencore Studies Cobalt Metal Production in the DRC, Targeting 28,000 Tonnes a Year by 2028 - Shanghai Metals Market",
+      "companies": [
+        "glencore"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQcUtBazBkSjA2U0NITUd2NkRCTFhzWHo0eGNuOHJQbllUTmRXYzJBbU9BNE1kNDNPZ2VwQUx4MHhDX19sODBXVlc3SE9uS0RvcENzMUNoNUpQNTRyM3dWODRodGVpOTh4RW1tR3FJTko5UkhMeDcxM3E0NGVvZ2IweGwybjBZcGdNRlhSOEZZbTh1Rk1kU2wtVEZGS3kxZkhKd0tNdHM5MzVOMndOQ201Znk5dmxENkhNMU1oU0pEMnZPdjdDZjU2Q05tNGs0YkV0anJaY3UyTlhDc09QYzNNRVpINDRZTDhNUWU2TEtTMnVfQkJxZTNz?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "glencore-2026-12-24-002",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Ownership of logistics firm Access World reverts to Glencore, sources say - marketscreener.com",
+      "companies": [
+        "glencore"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQa2xLR09rMElHemNSc25kZXM5Nk04N0ZaZlNSV3gyelViRjNOSHBoWHBDQXcxaHJtR3ZHQmI1Y1pfa1lHLUNrTXBVUTZqWUZoWFg3REY3bnBYN3VtMXp5V21DVkhNbVpoZWV5bEdEX05xRUM0b1BaOF83S2lhd21KdmhYbVNWNVFrMTN1dGtCNWFEM2hPcDhkYzlzVWd4NTh5VUFMQUd1bThoQlFTZ0xWdC1tbEhLdk0wUnBCbU5ZbFo3TkE?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "earnings": {
+      "today": 2,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "industry_general": {
+      "today": 3,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 3,
+    "sentiment_distribution": {
+      "positive": 0,
+      "neutral": 3,
+      "negative": 0
+    },
+    "top_companies": [
+      {
+        "id": "glencore",
+        "count": 3
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "industry_general",
+        "count": 3
+      },
+      {
+        "id": "earnings",
+        "count": 2
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 218,
+    "dup_title": 114,
+    "too_old": 83,
+    "gate1_blocked": 0,
+    "gate2_blocked": 6,
+    "passed": 15,
+    "pass_rate": "14.4%",
+    "gate2_block_rate": "5.8%",
+    "gate2_samples": [
+      "Tomra Systems ASA (TMR0.F) Seasonal Returns Chart - Yahoo Finance - Yahoo! Finance Canada",
+      "Glencore Regains Ownership Of Access World - Finimize",
+      "Glencore: Better Marketing, Lower Debt, But Limited Upside (OTCMKTS:GLCNF) - Seeking Alpha",
+      "Veolia Environnement SA (VVD.MU) Seasonal Returns Chart - Yahoo Finance - Yahoo! Finance Canada",
+      "VEOEF - Veolia Environnement | News - OTC Markets"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 3 則事件，焦點為嘉能可相關動態：「Ownership of logistics firm Access World reverts to Glenc...」。主要關注主題為產業通用、財報，市場情緒中性。",
+    "signals": [
+      {
+        "text": "Ownership of logistics firm Access World reverts to Glencore, sources say - R...（財報、產業通用）",
+        "level": "yellow"
+      },
+      {
+        "text": "Glencore Studies Cobalt Metal Production in the DRC, Targeting 28,000 Tonnes ...（財報、產業通用）",
+        "level": "yellow"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}
