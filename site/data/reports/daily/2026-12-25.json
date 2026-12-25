@@ -1,0 +1,154 @@
+{
+  "date": "2026-12-25",
+  "generated_at": "2026-12-25T15:26:21.978204Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "waste_connections-2026-12-25-001",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Waste Connections (WCN) Stock Looks Undervalued Based On Future Cash Flow - Yahoo Finance",
+      "companies": [
+        "waste_connections"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOYW81aVh5YlZnaHZHVmxPZnhnNFJTVkMxSEltT0FzX3lpS0V5MTloMVNYLUJ4SElxb2lOTXRVSms0RWRPclUwcUc5eUVPRGdpRDQ2RVprZFZHbkpHWWlOZXVmSHNocjJpSjQ1THZOVTh3ckNkUjZSRWV1UU9BOVpudXdRTk9yRS15R1M4b05kUTlNaU1Gb2FGZWFiUXNkanc?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "unknown-2026-12-25-002",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "California declares state of emergency at Chiquita Canyon Landfill - Waste Dive",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOTWstVGpLVEN3ZXNZeVhKODBIOTQ5WjR2ZWsyRnBrYXJrUkVCaWFuMGNvTUx6UXd6clk0TC1qV0xIQ3FMZ1hreG52blk5QWtCNDFsbXNwZVhyNC1YamhWbkVSa28wVG01bXdrMFBxdlE4V0RGYzZfNjhQYlB3cFh4RXdMdWxlM3YtZUVDQ2hOVF9xbkY5aVE5cnlzZkhuMTFQNGU0cmpzRUg?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "unknown-2026-12-25-003",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Gov. Newsom declares state of emergency in response to Chiquita Canyon Landfill explosion - ABC7 Los Angeles",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOc3NBQW1ya1BSQ3hkdzkxVkV0VzhDZW1BTUtUc1pJSFlKeHhwZ0NKVzVqNXdsRVc3NDVHZk4tOElsdFRvMW1IekFaZUJiTkFVTE1DaVdfbW9Fb283bHFlZks5ZHhGMkNqY3RSZFExcERsTEhjQ3lIN2ZGaUo2a0RjNkt4UHhMZkgxS01YX0NTT3hCdjVzR3ppaG9kaEt2UXlLNWxXa01MT0IwelJNRUJUOU5mdFhJczNfb1E?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "earnings": {
+      "today": 3,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "industry_general": {
+      "today": 3,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 3,
+    "sentiment_distribution": {
+      "positive": 0,
+      "neutral": 3,
+      "negative": 0
+    },
+    "top_companies": [
+      {
+        "id": "waste_connections",
+        "count": 1
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "earnings",
+        "count": 3
+      },
+      {
+        "id": "industry_general",
+        "count": 3
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 218,
+    "dup_title": 114,
+    "too_old": 93,
+    "gate1_blocked": 0,
+    "gate2_blocked": 2,
+    "passed": 9,
+    "pass_rate": "8.7%",
+    "gate2_block_rate": "1.9%",
+    "gate2_samples": [
+      "Tomra Systems ASA (TMR0.F) Seasonal Returns Chart - Yahoo Finance - Yahoo! Finance Canada",
+      "Sims Limited Subject to Substantial Holder Notice as RBC and Yarra Capital Disclose Ordinary Share M"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 3 則事件，焦點為WCN相關動態：「Waste Connections (WCN) Stock Looks Undervalued Based On ...」。主要關注主題為財報、產業通用，市場情緒中性。",
+    "signals": [
+      {
+        "text": "Waste Connections (WCN) Stock Looks Undervalued Based On Future Cash Flow - Y...（財報、產業通用）",
+        "level": "yellow"
+      },
+      {
+        "text": "California declares state of emergency at Chiquita Canyon Landfill - Waste Dive（財報、產業通用）",
+        "level": "yellow"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}
