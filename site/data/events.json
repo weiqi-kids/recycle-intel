@@ -1,5 +1,24 @@
 [
   {
+    "id": "unknown-2026-12-26-001",
+    "date": "2026-12-26",
+    "companies": [],
+    "topics": [
+      "battery_recycling",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "#AutoForward27: India's Battery Recycling Industry: Opportunities, Challenges And The Road Ahead - BW Auto World",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiywFBVV95cUxOU2xxN0pRV1NuVWU5M1M1ZnFkV0pzTU82VHdhM2UyRFRtODR2SlZPWW5aQmJOQlZBaWRyRVhTVkdvZlhXZFdJS2lQMTdFTVdSSUVRd1pEWkgwSmdwVEVkMDhpdFJLZzNHeGpLc05HWS",
+    "sources": [
+      {
+        "name": "google_news_battery_recycling",
+        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOU2xxN0pRV1NuVWU5M1M1ZnFkV0pzTU82VHdhM2UyRFRtODR2SlZPWW5aQmJOQlZBaWRyRVhTVkdvZlhXZFdJS2lQMTdFTVdSSUVRd1pEWkgwSmdwVEVkMDhpdFJLZzNHeGpLc05HWS1rNWZKVTkyLTUxeVZlVlRmeHpsZ2l0cVlBT21pR1VxNUFwcVctMXI4TTlhRXhDdHhBWDZIUU9xNEZ5WUd0U0RBcEQ0YVNvRk45di1pSHVmdjhuRzlRQlpybFM3dw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
     "id": "waste_connections-2026-12-25-001",
     "date": "2026-12-25",
     "companies": [
@@ -54,6 +73,66 @@
       {
         "name": "waste_connections",
         "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOc3NBQW1ya1BSQ3hkdzkxVkV0VzhDZW1BTUtUc1pJSFlKeHhwZ0NKVzVqNXdsRVc3NDVHZk4tOElsdFRvMW1IekFaZUJiTkFVTE1DaVdfbW9Fb283bHFlZks5ZHhGMkNqY3RSZFExcERsTEhjQ3lIN2ZGaUo2a0RjNkt4UHhMZkgxS01YX0NTT3hCdjVzR3ppaG9kaEt2UXlLNWxXa01MT0IwelJNRUJUOU5mdFhJczNfb1E?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "glencore-2026-12-25-004",
+    "date": "2026-12-25",
+    "companies": [
+      "glencore"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Glencore Said to Reacquire Access World Ownership in Dutch Public Auction - marketscreener.com",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMixAFBVV95cUxPVVA4TUc1TXd0R3ZrcF9HM2wyRUVLMDNmTjcxbEVoYUdPOHItRlhEYzVkU3JITHlDdy1aSTBwR3RPeWl6WHcxZ1docWJ4U2VCYkRpckE4bHFDZmhLeVBXNjBISmplWmJtaGNQOWZNUT",
+    "sources": [
+      {
+        "name": "glencore",
+        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPVVA4TUc1TXd0R3ZrcF9HM2wyRUVLMDNmTjcxbEVoYUdPOHItRlhEYzVkU3JITHlDdy1aSTBwR3RPeWl6WHcxZ1docWJ4U2VCYkRpckE4bHFDZmhLeVBXNjBISmplWmJtaGNQOWZNUTZKTzFOVElnSnhESjl2Ty1pbll2OVBLYi13WnJQNUtZVEV6eHlWY0gtdmdScDhYQUdCcnFVVVNnQU9HNURJRUFtenE3elJtNDl0MXk4VnFuaXdPWlRt?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "glencore-2026-12-25-005",
+    "date": "2026-12-25",
+    "companies": [
+      "glencore"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Glencore buys back Access World, holder of 23% of LME metal, in auction - Dealroom",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxPRFBURWxnQlFycV9pOTExemFSUDNRSGZVR2NQYmNnc0lBNnZQVC1Ebks2RnRvWVJZOXIxTU1EbFRZb0JobnRHS215NThibllUcWhFaXJkUmlZQUdoYnlRSHNtNXBWcTZremtiMkdkWn",
+    "sources": [
+      {
+        "name": "glencore",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPRFBURWxnQlFycV9pOTExemFSUDNRSGZVR2NQYmNnc0lBNnZQVC1Ebks2RnRvWVJZOXIxTU1EbFRZb0JobnRHS215NThibllUcWhFaXJkUmlZQUdoYnlRSHNtNXBWcTZremtiMkdkWnVuNFI1Tk5zM1lhSTRESi02UkF1am1mVmNhNl9aM29RRkF0c0VkYk5kSmtVYmUxWFpBeGVNeA?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "glencore-2026-12-25-006",
+    "date": "2026-12-25",
+    "companies": [
+      "glencore"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Glencore keeps Rio Tinto M&A open in aluminium, critical minerals market - AL Circle",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxNay0tdmJTakEzSjJudDV5dzYzY0ZFbWVhMjNaZTJWYzRjVE96bk9ZOVRqVGFmUTAyQUYxMGJqNE0tUENnQnltXzRyVGFzOHA4Tm5aRW80cmpqWnhWTmhZUHI3Z1U5b3h3T21SZ05ObW",
+    "sources": [
+      {
+        "name": "glencore",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNay0tdmJTakEzSjJudDV5dzYzY0ZFbWVhMjNaZTJWYzRjVE96bk9ZOVRqVGFmUTAyQUYxMGJqNE0tUENnQnltXzRyVGFzOHA4Tm5aRW80cmpqWnhWTmhZUHI3Z1U5b3h3T21SZ05ObWdkV245bmJLM1NQTllxWGpuaG9CUUVYV2lsaG5EWEViUjVKT2I0OTNKSWJiNzZOcG1qMUxkSnl5ZVh3VVdJ?oc=5",
         "type": "rss"
       }
     ]
@@ -429,6 +508,44 @@
       {
         "name": "sims",
         "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1vSGV5cTUyU3l2ZU1KTHZqWl95TFFvUFJhY1Y4OFYtUXd5ZU96X3NPY0Q2RGJsMmxfWl93aTd0T21pUFZRYnVYd0ZKamFDNjRDRVJJQVUtWmdZSlpRZ0xoQWtGQQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "tomra-2026-12-23-016",
+    "date": "2026-12-23",
+    "companies": [
+      "tomra"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Tomra Systems ASA (TMRA: FRA) Stock Price & News - Google",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiWEFVX3lxTE92ME1wR0lfcGxJQlo0TUN5aDZGOU5wQUhwZFhrU3hxMU9GRFdIWmVHa2k0c3d5LU1ad20wVzlWdmNBV0pQX1lyaXhTNWJIRWZvc0k2TGoxTkg?oc=5\" target=\"_blank\">Tomra Sy",
+    "sources": [
+      {
+        "name": "tomra",
+        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE92ME1wR0lfcGxJQlo0TUN5aDZGOU5wQUhwZFhrU3hxMU9GRFdIWmVHa2k0c3d5LU1ad20wVzlWdmNBV0pQX1lyaXhTNWJIRWZvc0k2TGoxTkg?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-23-017",
+    "date": "2026-12-23",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Judge Considers Free Hotel Stay Extension for Residents Near Chiquita Landfill - MyNewsLA.com",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxNZTFRLThNM2ZIbklHaWlPZGlLb0NGaFF6RTNGWjdxM1FpZXZCSVBiMk5TMms2TnRhRmR0MjViSFVrbzg4NVkzYnRrQXJKT0ZqM0xoZFN3MlFlazdQTUhDTXlHS1JPWmZVajltYkxEME",
+    "sources": [
+      {
+        "name": "waste_connections",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNZTFRLThNM2ZIbklHaWlPZGlLb0NGaFF6RTNGWjdxM1FpZXZCSVBiMk5TMms2TnRhRmR0MjViSFVrbzg4NVkzYnRrQXJKT0ZqM0xoZFN3MlFlazdQTUhDTXlHS1JPWmZVajltYkxEMEZaTy1jZlM5V05leW9KLXlHeDU1V1ZNTWNhejU2dHlzMTlPVmZiOEdTQl9Dd1ptMWtmOEZwTXBSMjYzei10ZHdMeUR3?oc=5",
         "type": "rss"
       }
     ]
