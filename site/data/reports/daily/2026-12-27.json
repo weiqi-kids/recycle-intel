@@ -1,0 +1,125 @@
+{
+  "date": "2026-12-27",
+  "generated_at": "2026-12-27T15:01:23.037344Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "unknown-2026-12-27-002",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "The global mining giant run by South Africans where the average employee makes R53.6 million for the company - Daily Investor",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNakQ3ZHFYbkRPVnBNU3REX3BOUkdYR2lVQmYydEFBd2UzTjMxa2Z3MU1XdzBzb2E5YnNoQVgzYnBHRDAyRWRVbVUwZHRYaGl3UXF2cmUtU3RqOVFuNVBwc29RLWo0MXc0LW1FamNPNTZnaWRKRUhRR2tIM0I4TDllVHdCMkdObXRnQ2tSYU9TTWhFYU05T2NhOElNMENwLVFXRUE0ZEFSSkdabXVNcjExd1NmbEMtUGttbXp6Q25DN2xTWDZHYk83TFF3NVlNd2tzZ1NmOUttUkx0UWM1T0NZS0Q3RQ?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "tomra-2026-12-27-001",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Tomra Systems ASA (TOM/NOK) Stock Price Prediction for 2027, 2030-2040 - Traders Union",
+      "companies": [
+        "tomra"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1abFJlbUF6WkwweDdKdFBnT05hSTlxNEtiSlFzT3UtNFFmbFZTekVPZGtEenJZelk2UUhoY3IwamhFTk0yam1uRjZfajlXckFFYUhuNk8xZ0N1X0RwcHFrWWJ5Yw?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "industry_general": {
+      "today": 2,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "earnings": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 2,
+    "sentiment_distribution": {
+      "positive": 0,
+      "neutral": 2,
+      "negative": 0
+    },
+    "top_companies": [
+      {
+        "id": "tomra",
+        "count": 1
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "industry_general",
+        "count": 2
+      },
+      {
+        "id": "earnings",
+        "count": 1
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 117,
+    "dup_title": 80,
+    "too_old": 34,
+    "gate1_blocked": 0,
+    "gate2_blocked": 0,
+    "passed": 3,
+    "pass_rate": "8.1%",
+    "gate2_block_rate": "0.0%",
+    "gate2_samples": [],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 2 則事件，焦點為陶朗相關動態：「The global mining giant run by South Africans where the a...」。主要關注主題為產業通用、財報，市場情緒中性。",
+    "signals": [
+      {
+        "text": "The global mining giant run by South Africans where the average employee make...（財報、產業通用）",
+        "level": "yellow"
+      },
+      {
+        "text": "Tomra Systems ASA (TOM/NOK) Stock Price Prediction for 2027, 2030-2040 - Trad...（產業通用）",
+        "level": "green"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}
