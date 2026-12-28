@@ -1,0 +1,15 @@
+{
+  "total_raw": 255,
+  "dup_title": 145,
+  "no_date": 0,
+  "too_old": 95,
+  "gate1_fail": 0,
+  "gate2_fail": 4,
+  "passed": 11,
+  "gate2_samples": [
+    "Glencore: Better Marketing, Lower Debt, But Limited Upside (OTCMKTS:GLCNF) - Seeking Alpha",
+    "Veolia Environnement: Target Price Consensus and Analysts Recommendations | VIE | FR0000124141 - mar",
+    "Veolia Environnement SA Market Cap – EURONEXT:VIE - TradingView",
+    "Sims Limited Subject to Substantial Holder Notice as RBC and Yarra Capital Disclose Ordinary Share M"
+  ]
+}
