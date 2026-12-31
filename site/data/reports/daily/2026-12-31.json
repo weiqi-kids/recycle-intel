@@ -1,0 +1,217 @@
+{
+  "date": "2026-12-31",
+  "generated_at": "2026-12-31T15:56:32.619778Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "glencore-2026-12-31-004",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Trump’s new tariffs on copper boost mining shares; Glencore soars in London - Il Sole 24 ORE",
+      "companies": [
+        "glencore"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQeTBYNXEzMjNVbWNDYTVVZ2t5aTJSa3VnRjVsUjlVcWJLUWFMOWxjRWRWUWtDTDEwTkZLNmNuanNSdU1wR0w3NXBuVm9IRm92X083WWZ4aEVWbC00TFlFVnV5M01PTEJkcVMyUVBmc3gzTGR0OEJvZERzUTgyZm1hUElGZUVQYzlKWTlza1ZPTHFwVkhyTndTZ0REWlJYbWJqZGR0dVo4OG9UQ3ZEN0xHRnJ0NUFzX00?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "waste_connections-2026-12-31-007",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Waste Connections closes down 0.96% on the Canadian stock market - 재경일보",
+      "companies": [
+        "waste_connections"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5rVmpXS1dtVkZtcWRRbldNaTVqdE16emlMbF9fcnVPZTVoeVZydmt4SXVmQXR3cjdkWHpQd0REcmQxaWs5cWdER2xpLXQ3R2hPNlBuQkxQa1AyQ1FVUGZ4Z2Fn?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "veolia-2026-12-31-008",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Veolia Environnement SA (VIEP.XD) recent insider transactions - Yahoo Finance UK",
+      "companies": [
+        "veolia"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE10TGxwZmtSYU9zUEd1TXkzb2Y4aEMzYnFwMTVUeVVRLTdHT2hpVWpRQ183WEs4OWFEUkZKRmk1MGlHRUR0VlpCNmVpTndfdlk0bjFaY1NBTk1TSVdfekZvRGh2TFFSYWl6NEhuVTItZGhBUQ?oc=5"
+    },
+    {
+      "rank": 4,
+      "event_id": "veolia-2026-12-31-010",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Veolia Environnement SA (VIEP.XD) company profile and facts - Yahoo Finance Australia",
+      "companies": [
+        "veolia"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1Kc2laaUtZTHpBQ201Y0VXQnJGU1NsUENiNVJKSUZ5SzRPVndKbDNqeFlWNi1zeTFwbUhEc0ZVdEN5dGh2UkdCN0pkNV9DeEY4XzlnQzJBT1BIZy1KVHNheQ?oc=5"
+    },
+    {
+      "rank": 5,
+      "event_id": "veolia-2026-12-31-011",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Veolia Environnement SA (VIEP.XD) Q2 FY2026 earnings call transcript - Yahoo Finance",
+      "companies": [
+        "veolia"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNN25NQlByZVo2b1E1cTlRdE5KX195VVFUUVhfMnFYSEtQQjlUc3piekhTblZrbWNyTHFWNURYeWRsNFdhNWkzdENzLTRONUN1UHI4X1h0THVoT3pvNHpmNGVKVzN4ZENoZ3gwZEd4dDBDb2hLX2VxcXIzRTNGcHFHSmFreW5lQjFGck5TaVliUmlWYkdq?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "industry_general": {
+      "today": 13,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.08,
+      "sentiment_7d_avg": null
+    },
+    "earnings": {
+      "today": 7,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 16,
+    "sentiment_distribution": {
+      "positive": 1,
+      "neutral": 15,
+      "negative": 0
+    },
+    "top_companies": [
+      {
+        "id": "veolia",
+        "count": 7
+      },
+      {
+        "id": "glencore",
+        "count": 5
+      },
+      {
+        "id": "waste_connections",
+        "count": 2
+      },
+      {
+        "id": "sims",
+        "count": 2
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "industry_general",
+        "count": 13
+      },
+      {
+        "id": "earnings",
+        "count": 7
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 257,
+    "dup_title": 137,
+    "too_old": 96,
+    "gate1_blocked": 0,
+    "gate2_blocked": 1,
+    "passed": 23,
+    "pass_rate": "19.2%",
+    "gate2_block_rate": "0.8%",
+    "gate2_samples": [
+      "Veolia Environnement SA (VIEP.XD) income statement - Yahoo Finance Australia"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 16 則事件，焦點為威立雅、嘉能可、WCN相關動態：「Trump’s new tariffs on copper boost mining shares; Glenco...」。整體情緒偏正面，市場信心回溫。",
+    "signals": [
+      {
+        "text": "Trump’s new tariffs on copper boost mining shares; Glencore soars in London -...（財報、產業通用）",
+        "level": "yellow"
+      },
+      {
+        "text": "Waste Connections closes down 0.96% on the Canadian stock market - 재경일보（財報、產業通用）",
+        "level": "yellow"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}

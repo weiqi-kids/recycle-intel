@@ -1,0 +1,12 @@
+{
+  "total_raw": 257,
+  "dup_title": 137,
+  "no_date": 0,
+  "too_old": 96,
+  "gate1_fail": 0,
+  "gate2_fail": 1,
+  "passed": 23,
+  "gate2_samples": [
+    "Veolia Environnement SA (VIEP.XD) income statement - Yahoo Finance Australia"
+  ]
+}
