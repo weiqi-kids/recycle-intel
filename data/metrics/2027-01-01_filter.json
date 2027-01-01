@@ -1,0 +1,15 @@
+{
+  "total_raw": 257,
+  "dup_title": 154,
+  "no_date": 0,
+  "too_old": 84,
+  "gate1_fail": 0,
+  "gate2_fail": 4,
+  "passed": 15,
+  "gate2_samples": [
+    "GLNCY Rises on Renewed Glencore Takeover Interest Report - GuruFocus",
+    "Veolia Environnement SA (VIEP.XD) Seasonal returns chart - Yahoo Finance Australia",
+    "Veolia Environnement SA (VIEP.XD) recent insider transactions - Yahoo Finance Australia",
+    "Veolia Environnement SA (VIEP.XD) income statement - Yahoo Finance UK"
+  ]
+}

@@ -1,5 +1,45 @@
 [
   {
+    "id": "aurubis-2027-01-01-001",
+    "date": "2027-01-01",
+    "companies": [
+      "aurubis"
+    ],
+    "topics": [
+      "earnings",
+      "industry_general"
+    ],
+    "impact": "positive",
+    "title": "Aurubis closes fiscal year with earnings growth - American Recycler",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMimAFBVV95cUxPakxjX1hUWHpwcUF1NE9mSUZsYjNLbEJsMFR6Q0JnZzcyb1Azejl3cE55bC1GcUtWeVR6SzVMUVgzbk5wVHA0a01DMk1fSjJlVVRUNmFucjRBSDVPa3R3YmtzMGo1em1iMzJlZm43WF",
+    "sources": [
+      {
+        "name": "aurubis",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPakxjX1hUWHpwcUF1NE9mSUZsYjNLbEJsMFR6Q0JnZzcyb1Azejl3cE55bC1GcUtWeVR6SzVMUVgzbk5wVHA0a01DMk1fSjJlVVRUNmFucjRBSDVPa3R3YmtzMGo1em1iMzJlZm43WFJMQTFrM3JnOVNFU1AzUURyU1FaV1BibXh4SDJLR2dOZ0RPc05GWE9veQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2027-01-01-002",
+    "date": "2027-01-01",
+    "companies": [],
+    "topics": [
+      "earnings",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Can EV Batteries Power Their Own Recycling? - Securities.io",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMic0FVX3lxTE1tTlFWYm9Ed011WnY1aVIxekxaN3RDcTRHSmkzOGRuREVFV19DZklFRUk0cDY2d3BXNjJ6cXJ5RC02Y1BiNjQ3Q1NCQk9OOTJaMTVUMURPRWdkSmM0RGJlWElmb3hQRWYyVGF3bk1vTk",
+    "sources": [
+      {
+        "name": "google_news_battery_recycling",
+        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1tTlFWYm9Ed011WnY1aVIxekxaN3RDcTRHSmkzOGRuREVFV19DZklFRUk0cDY2d3BXNjJ6cXJ5RC02Y1BiNjQ3Q1NCQk9OOTJaMTVUMURPRWdkSmM0RGJlWElmb3hQRWYyVGF3bk1vTk5JN3M?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
     "id": "glencore-2026-12-31-001",
     "date": "2026-12-31",
     "companies": [
@@ -324,6 +364,250 @@
     ]
   },
   {
+    "id": "glencore-2026-12-31-017",
+    "date": "2026-12-31",
+    "companies": [
+      "glencore"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Glencore shares: could a 25% copper shortage make them a must-have for 2027? - The Twelfth Magpie",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMitgFBVV95cUxObjVPSUxiRm5IbVZjdlNlZmhHUkp4RW9sRlpmVDNVVTBJNXZPU3JtOEp6XzFETDk2dG50c3p6eHgxWF90TlRPU2ZHUXBmOU0wc2pNczdNMGxyLXA1eXNXYzk3dlpuVUtpOWJxOE45bl",
+    "sources": [
+      {
+        "name": "glencore",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxObjVPSUxiRm5IbVZjdlNlZmhHUkp4RW9sRlpmVDNVVTBJNXZPU3JtOEp6XzFETDk2dG50c3p6eHgxWF90TlRPU2ZHUXBmOU0wc2pNczdNMGxyLXA1eXNXYzk3dlpuVUtpOWJxOE45blplR0EzbEdQek1NeF9Rc0J4OTA0Mkx2WFRrSHBMcVJZWFAxaFoxOHRsaVFlcnJ4T3dlRjZGWUx5eUFlcENoX1Zqd21Pd3RFdw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "glencore-2026-12-31-018",
+    "date": "2026-12-31",
+    "companies": [
+      "glencore"
+    ],
+    "topics": [
+      "earnings",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Glencore (LSE:GLEN) Stock Still Looks Undervalued Despite Its 59% Run - Yahoo Finance",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMimgFBVV95cUxPUzlZVXc2SkI3T2ZnLXFqRk5fM3lEdndzODJEb00yR2FsLVQ5RVFhNkVzNm5wODV0dXhVaFNnT3VQOU9Yd2VmS0xDSjIyZGx0Q1VITXJsSDY2M2dlUFF0RHVZWTZMR1E3Y3c0bDFpdG",
+    "sources": [
+      {
+        "name": "glencore",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPUzlZVXc2SkI3T2ZnLXFqRk5fM3lEdndzODJEb00yR2FsLVQ5RVFhNkVzNm5wODV0dXhVaFNnT3VQOU9Yd2VmS0xDSjIyZGx0Q1VITXJsSDY2M2dlUFF0RHVZWTZMR1E3Y3c0bDFpdGtEblVzdkxCeGVOdUNDckdqSlVCRUZlV08wQlhhTE01ZUQ3cFhheVdfN0pn?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "glencore-2026-12-31-019",
+    "date": "2026-12-31",
+    "companies": [
+      "glencore"
+    ],
+    "topics": [
+      "earnings",
+      "commodity_price",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Glencore Stock And 2 European Commodity Plays For Higher Energy And Metal Prices - Yahoo Finance",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxNX1JZUzFmTTRXVW1RUzZwdVp3Z2NRRDA0MVh2dGQ2UU9fSkItWEJVcnUxcTRMelZrcFlCNXdTRTlJRF9ZZ0pUUGJFd0VOVWU0WndCTWw0ak5oRGNXRWVxSkx1T191SXVaU2dtZ2R3WV",
+    "sources": [
+      {
+        "name": "glencore",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNX1JZUzFmTTRXVW1RUzZwdVp3Z2NRRDA0MVh2dGQ2UU9fSkItWEJVcnUxcTRMelZrcFlCNXdTRTlJRF9ZZ0pUUGJFd0VOVWU0WndCTWw0ak5oRGNXRWVxSkx1T191SXVaU2dtZ2R3WVNGQWNpdVd0SDV3UFVLeEhTazNCSkFHLWozWjZXbWZYVEpJcUpEeS05T3A0SjAxbktPbWN1YzUwU3c?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "veolia-2026-12-31-020",
+    "date": "2026-12-31",
+    "companies": [
+      "veolia"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Veolia Environnement SA (VIEP.XD) stock price, news, quote and history - Yahoo Finance UK",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiVkFVX3lxTFBaMDFFRmhLMGNKcmFnRWNWcUhwY2pCWWYtRk9mZnFZVDhGU2JEU2tWRUwwd3JiMWpvRmtITC1QeW1BcUkyeERUMDZwMUN1dklvbHpvZzNR?oc=5\" target=\"_blank\">Veolia Envi",
+    "sources": [
+      {
+        "name": "veolia",
+        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBaMDFFRmhLMGNKcmFnRWNWcUhwY2pCWWYtRk9mZnFZVDhGU2JEU2tWRUwwd3JiMWpvRmtITC1QeW1BcUkyeERUMDZwMUN1dklvbHpvZzNR?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "veolia-2026-12-31-021",
+    "date": "2026-12-31",
+    "companies": [
+      "veolia"
+    ],
+    "topics": [
+      "earnings",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Veolia Environnement SA (VIEP.XD) company profile and facts - Yahoo Finance UK",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTE1nLV90X3ZLa0IyVGtSS0RJemVuUktqUnNiVEpvdVoxOEZPeVVMUnV6eEcwenRFX1ozQ1l5N3dnM2FvSDVOM0huTERSa3BaR25iQi00YkRFbTR4Z3BLc1YzQQ?oc=5\" target=\"_blan",
+    "sources": [
+      {
+        "name": "veolia",
+        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1nLV90X3ZLa0IyVGtSS0RJemVuUktqUnNiVEpvdVoxOEZPeVVMUnV6eEcwenRFX1ozQ1l5N3dnM2FvSDVOM0huTERSa3BaR25iQi00YkRFbTR4Z3BLc1YzQQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "veolia-2026-12-31-022",
+    "date": "2026-12-31",
+    "companies": [
+      "veolia"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "Veolia Environnement SA (VIEP.XD) Seasonal returns chart - Yahoo Finance UK",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZkFVX3lxTE01RUYwUTlYYl9TNzJma2MyNXVvd002R0ZiM0UzeE45NHFHb3NVcFlWRlJmZ25MT1R3UFBiNFg2U1dsSm5pbjNBMkV3X0lzZjBNRjBmTV9hS0xRR0tjV3VJQTBTWHZSQQ?oc=5\" targe",
+    "sources": [
+      {
+        "name": "veolia",
+        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE01RUYwUTlYYl9TNzJma2MyNXVvd002R0ZiM0UzeE45NHFHb3NVcFlWRlJmZ25MT1R3UFBiNFg2U1dsSm5pbjNBMkV3X0lzZjBNRjBmTV9hS0xRR0tjV3VJQTBTWHZSQQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "veolia-2026-12-31-023",
+    "date": "2026-12-31",
+    "companies": [
+      "veolia"
+    ],
+    "topics": [
+      "guidance"
+    ],
+    "impact": "neutral",
+    "title": "Veolia Environnement SA (VIEP.XD) Analyst Ratings, Estimates & Forecasts - Yahoo Finance - Yahoo! Finance Canada",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYkFVX3lxTE9VTFNLRmhBSkxQd0FrS0F1X0tQMmNYQ09JVEpPTDBCTVFuQTFXVHAybm50NWNFdW1DVlpjLWNBblhyNFJ6NWVmVmU5RG1CVDRQbGRBODN2ajI2SDJ6MDBaNmhn?oc=5\" target=\"_bl",
+    "sources": [
+      {
+        "name": "veolia",
+        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9VTFNLRmhBSkxQd0FrS0F1X0tQMmNYQ09JVEpPTDBCTVFuQTFXVHAybm50NWNFdW1DVlpjLWNBblhyNFJ6NWVmVmU5RG1CVDRQbGRBODN2ajI2SDJ6MDBaNmhn?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "veolia-2026-12-31-024",
+    "date": "2026-12-31",
+    "companies": [
+      "veolia"
+    ],
+    "topics": [
+      "earnings",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Veolia Environnement SA (VIEP.XD) options chain - Yahoo Finance UK",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTFBMbklQRnVacFBQMHFabGpWSm9Jc1lWVDBnM3paV2Q2eVZFZmNrOFFuZjIwZ1VRQ25zRFhlUWVxbHpPdkR3cm1lS0RiWFF1UGJDRzB6eTVUdWdjeEVYM0ZWbA?oc=5\" target=\"_blan",
+    "sources": [
+      {
+        "name": "veolia",
+        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBMbklQRnVacFBQMHFabGpWSm9Jc1lWVDBnM3paV2Q2eVZFZmNrOFFuZjIwZ1VRQ25zRFhlUWVxbHpPdkR3cm1lS0RiWFF1UGJDRzB6eTVUdWdjeEVYM0ZWbA?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "veolia-2026-12-31-025",
+    "date": "2026-12-31",
+    "companies": [
+      "veolia"
+    ],
+    "topics": [
+      "guidance"
+    ],
+    "impact": "neutral",
+    "title": "Veolia Environnement SA (VIEP.XD) analyst ratings, estimates and forecasts - Yahoo Finance UK",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYkFVX3lxTFAwNkJabHJ0V3pUbmRjS21WVE4wVW4xamxCakEyLWd1a1RzZEkwaFRab1hYQWF6MXZvOHpON2VxdUIxUVU3MkUweXh5dkRMSmM2cWdHSlVrdEkxa3otblRRNENR?oc=5\" target=\"_bl",
+    "sources": [
+      {
+        "name": "veolia",
+        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFAwNkJabHJ0V3pUbmRjS21WVE4wVW4xamxCakEyLWd1a1RzZEkwaFRab1hYQWF6MXZvOHpON2VxdUIxUVU3MkUweXh5dkRMSmM2cWdHSlVrdEkxa3otblRRNENR?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "veolia-2026-12-31-026",
+    "date": "2026-12-31",
+    "companies": [
+      "veolia"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Veolia Environnement SA (VIEP.XD) Q4 FY2025 earnings call transcript - Yahoo Finance",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMilAFBVV95cUxPMmN0RFFDV2tUWnFhbXE5a2publ93aFlmLTI0d3RZM01wWUFHeFROODFIa1dzblBiLTJ4eXdIOWxIX2xfeXMzMVNhSzh4VzhEZzNRaVUtSVFOajFzSHQxaVN5eW9GZjA0RUhUcFBoan",
+    "sources": [
+      {
+        "name": "veolia",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPMmN0RFFDV2tUWnFhbXE5a2publ93aFlmLTI0d3RZM01wWUFHeFROODFIa1dzblBiLTJ4eXdIOWxIX2xfeXMzMVNhSzh4VzhEZzNRaVUtSVFOajFzSHQxaVN5eW9GZjA0RUhUcFBoanBUQThaWndqQm9KRW1Vb2ZiUmpIS2NCRDVrZFMwVEpmTFFTTE91?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "veolia-2026-12-31-027",
+    "date": "2026-12-31",
+    "companies": [
+      "veolia"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Veolia Environnement SA (VIEP.XD) Stock Historical Prices & Data - Yahoo Finance - Yahoo! Finance Canada",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTFBnQnZxek1CSEk3bHJBcDlOWXMxbHNrbm5vVnZaN2JrdDExS1RsYmh0aGlTSGVGTFRDdl9DYy1BR2pLNXIycHp6bVFQaGUyZXlOME5oaV9hLXFIYVFqR2s3eQ?oc=5\" target=\"_blan",
+    "sources": [
+      {
+        "name": "veolia",
+        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBnQnZxek1CSEk3bHJBcDlOWXMxbHNrbm5vVnZaN2JrdDExS1RsYmh0aGlTSGVGTFRDdl9DYy1BR2pLNXIycHp6bVFQaGUyZXlOME5oaV9hLXFIYVFqR2s3eQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "veolia-2026-12-31-028",
+    "date": "2026-12-31",
+    "companies": [
+      "veolia"
+    ],
+    "topics": [
+      "earnings",
+      "guidance"
+    ],
+    "impact": "neutral",
+    "title": "Veolia Environnement SA (VIEP.XD) analyst ratings, estimates and forecasts - Yahoo Finance Australia",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYkFVX3lxTE1GM3lqOGJmTGFtZDdhWEkybDZQd2RON054RS1IdzFiUDB4SUFReFZ2OWdlaTl3WmcyUWdpVzhjX3QzV0ZDN2xfQl9VS1JyLVZQZ3BTMEhtaXE1M3k0Q2RwQlhB?oc=5\" target=\"_bl",
+    "sources": [
+      {
+        "name": "veolia",
+        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1GM3lqOGJmTGFtZDdhWEkybDZQd2RON054RS1IdzFiUDB4SUFReFZ2OWdlaTl3WmcyUWdpVzhjX3QzV0ZDN2xfQl9VS1JyLVZQZ3BTMEhtaXE1M3k0Q2RwQlhB?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
     "id": "glencore-2026-12-30-001",
     "date": "2026-12-30",
     "companies": [
@@ -560,6 +844,26 @@
       {
         "name": "abtc",
         "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPdlp5QzZGeU1YZk9RcU5nMmF3eW4zejRtRUxacUpkTWpJdmQyUmI4WkhyRmlXQTZPanZ3cUZIV1MtRVFFR3ZZUlFwaWZ1TUI2UUU5ZDZGQnNaek0zZGMzZDhpWlRGdjlnUzAwNE9HUzYtNm4xcWphVkR3WjhUaVN6VkxNeWdYZmdDUTlqV08xSEpLeUZMVmlSbk5nejFnbUMwN2x1MV9xdUtYRjF3eVdXaWJGdU16dmM3eVVYYUxpMXpWWDV5RkdSbHdoSEtxRFJZVmlxU3RjWUNCLWVuZGY5ddIB5gFBVV95cUxQQTJLdkttYk9wdDl6Zk1OZ2VNMEt5V2l6QXVKS251V2FKTWE3Nld5SExzUUhaWjhFWWdJbUEzNWwzaG5yWWFmTW9nNVU0ZkxRYmJXZk9fWVdPcGVoVlM5VkxBVkhES3pJYlZsVklVN3JBTUVZVVhBNE9ycks1MWtsbjlXaHg4bEFGN2RWeEFZei1nUmVLb09ZTHZSNkxuZ085U28wWnBOd1ltT2tFZXVIRE9HUEZiTG1XbExZRl9jYzZTSWJNSG05NEtJM0l6eTgxLWpvLVRzdG9QUHNMOWFIZjBoejhLUQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "veolia-2026-12-29-003",
+    "date": "2026-12-29",
+    "companies": [
+      "veolia"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Veolia Environnement SA (VIEP.XC) stock price, news, quote and history - Yahoo Finance UK",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiVkFVX3lxTFBZX21LRzR0Y1R6b2xCTngtU0ZoaGtjY1ZIQmFGQ0dSRldZZWxsbW10cGZWa1NnNnBOc1hhZDhMYjVYSmE0ZnB3SS1oMG5GOFQyWXMwMHp3?oc=5\" target=\"_blank\">Veolia Envi",
+    "sources": [
+      {
+        "name": "veolia",
+        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBZX21LRzR0Y1R6b2xCTngtU0ZoaGtjY1ZIQmFGQ0dSRldZZWxsbW10cGZWa1NnNnBOc1hhZDhMYjVYSmE0ZnB3SS1oMG5GOFQyWXMwMHp3?oc=5",
         "type": "rss"
       }
     ]
