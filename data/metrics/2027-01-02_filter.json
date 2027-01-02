@@ -1,0 +1,16 @@
+{
+  "total_raw": 257,
+  "dup_title": 160,
+  "no_date": 0,
+  "too_old": 88,
+  "gate1_fail": 0,
+  "gate2_fail": 5,
+  "passed": 4,
+  "gate2_samples": [
+    "Veolia Environnement: Target Price Consensus and Analysts Recommendations | VIE | FR0000124141 - mar",
+    "Veolia Environnement SA (VIEP.XD) Seasonal returns chart - Yahoo Finance Australia",
+    "Veolia Environnement SA (VIEP.XD) recent insider transactions - Yahoo Finance Australia",
+    "Veolia Environnement SA (VIEP.XD) income statement - Yahoo Finance UK",
+    "Veolia Environnement SA (VIEP.XD) balance sheet - Yahoo Finance Australia"
+  ]
+}

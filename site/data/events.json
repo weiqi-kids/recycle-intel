@@ -1,5 +1,23 @@
 [
   {
+    "id": "unknown-2027-01-02-001",
+    "date": "2027-01-02",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "What Happens to EV Batteries When They Die: 70% Left - shattered.io",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMilAFBVV95cUxOckpOQjg1ZlpxbUtzSHdfcnF3cHd1UXIyV0ZqQWhub1poYW9BVFhFMmVfOFlFRzZVaHhKN2RTNUxlOHlOclhlTmdqTm1NYTB5d1I5UE9iai03X2h1MDdsaEl6c3ZjRDZ3bG00UlN6N0",
+    "sources": [
+      {
+        "name": "google_news_battery_recycling",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOckpOQjg1ZlpxbUtzSHdfcnF3cHd1UXIyV0ZqQWhub1poYW9BVFhFMmVfOFlFRzZVaHhKN2RTNUxlOHlOclhlTmdqTm1NYTB5d1I5UE9iai03X2h1MDdsaEl6c3ZjRDZ3bG00UlN6N0xhN3BhNldCSmdFNHRBZkYtWmpUZnR2elRoLURrTE5GM1ZRWUxh?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
     "id": "aurubis-2027-01-01-001",
     "date": "2027-01-01",
     "companies": [
@@ -35,6 +53,25 @@
       {
         "name": "google_news_battery_recycling",
         "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1tTlFWYm9Ed011WnY1aVIxekxaN3RDcTRHSmkzOGRuREVFV19DZklFRUk0cDY2d3BXNjJ6cXJ5RC02Y1BiNjQ3Q1NCQk9OOTJaMTVUMURPRWdkSmM0RGJlWElmb3hQRWYyVGF3bk1vTk5JN3M?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2027-01-01-003",
+    "date": "2027-01-01",
+    "companies": [],
+    "topics": [
+      "earnings",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Billionaire Bill Gates' Foundation Dumped 6.2 Million Shares of This Dividend Stock but Still Has $4.2 Billion Invested - 24/7 Wall St.",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi8wFBVV95cUxNb0UzaVRFZ1g3eGVGZUNXM3QwZGk1REszQVNacGtpaS1sdkFnLUg2UXdQNGExZzlCTlo0WU1oOVF3bGUzb0luYTU5MV81bk1EUjJYSTlhcVc5aGZUZGt2MGFHX0hHR2lySjJCRnAyWW",
+    "sources": [
+      {
+        "name": "waste_connections",
+        "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNb0UzaVRFZ1g3eGVGZUNXM3QwZGk1REszQVNacGtpaS1sdkFnLUg2UXdQNGExZzlCTlo0WU1oOVF3bGUzb0luYTU5MV81bk1EUjJYSTlhcVc5aGZUZGt2MGFHX0hHR2lySjJCRnAyWWpKbUdJMlFUX0VnZGpNdU02ZTRnLURncS1XVTlCblg4aFpjcXlPaVROdGFhNUNVcnBWdkJxQjhaMFJlenF6VldqLV9LU2xkcDVDdjkwMWNSQ1pVel9sVTducWpGWGtmNXI5dFpiMG9aNWRVa0hsZ3B3cEpjLUl3aVNQUklkdHpPMnk3WlU?oc=5",
         "type": "rss"
       }
     ]
@@ -603,6 +640,47 @@
       {
         "name": "veolia",
         "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1GM3lqOGJmTGFtZDdhWEkybDZQd2RON054RS1IdzFiUDB4SUFReFZ2OWdlaTl3WmcyUWdpVzhjX3QzV0ZDN2xfQl9VS1JyLVZQZ3BTMEhtaXE1M3k0Q2RwQlhB?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "glencore-2026-12-31-029",
+    "date": "2026-12-31",
+    "companies": [
+      "glencore"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Antofagasta, Glencore and Rio Tinto benefit from US decision on copper - marketscreener.com",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi5gFBVV95cUxPLWtCMy01eTBjZW53MWJvTjN2OG9RcllDMGp2Z2ViRzdaVVJvZnR2RnFEbGpzTHFNMHotOTh0Y0hRRHdDRDNjZzM3X2hSdFN1c3o4YU1uQVJvZm5OZnowUTRUbmQ0Y21wendMXzNmV3",
+    "sources": [
+      {
+        "name": "glencore",
+        "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPLWtCMy01eTBjZW53MWJvTjN2OG9RcllDMGp2Z2ViRzdaVVJvZnR2RnFEbGpzTHFNMHotOTh0Y0hRRHdDRDNjZzM3X2hSdFN1c3o4YU1uQVJvZm5OZnowUTRUbmQ0Y21wendMXzNmV3drbWpFc2dPVjhFZXJNaFNCdkdEWE5xUmlMck1ITmVnZTZyeVVwX3RqaGtkSmprcVkzZl84MmlzSnlwRngxQmdjNV9sWmY1dE5CRWJCZjE5Z09uSjdRQ0c1ZXBUTkkwM2dta19jTkVETlJzZy01UnBrcU8zTTNidw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "waste_connections-2026-12-31-030",
+    "date": "2026-12-31",
+    "companies": [
+      "waste_connections"
+    ],
+    "topics": [
+      "circular_economy_policy",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Waste Connections Inc (UI51.SG) Analyst Insights, Price Targets & Recommendations - Yahoo Finance - Yahoo! Finance Canada",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTE1BVDlTcEpRZmlyNjZDTHpjMk5MeUNXMUgzUjlGVjkwR25qc0xCYzdLY1BGaml3TlV5ZjIxbkZUSERLTVloWDVCaVhXdU1Lb0N5ZUJkVVktUGZnQ0hQSnBBYkVma2JOZERxTFh1Nw?oc=",
+    "sources": [
+      {
+        "name": "waste_connections",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1BVDlTcEpRZmlyNjZDTHpjMk5MeUNXMUgzUjlGVjkwR25qc0xCYzdLY1BGaml3TlV5ZjIxbkZUSERLTVloWDVCaVhXdU1Lb0N5ZUJkVVktUGZnQ0hQSnBBYkVma2JOZERxTFh1Nw?oc=5",
         "type": "rss"
       }
     ]

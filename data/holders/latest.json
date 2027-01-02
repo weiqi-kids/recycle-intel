@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T16:18:45.258325+00:00",
+  "updated_at": "2027-01-02T15:00:58.258266+00:00",
   "companies": {
     "tomra": {
       "name": "TOMRA Systems",
@@ -231,19 +231,6 @@
           "shares": 4149113,
           "pct_held": 1.66,
           "value": 718833827
-        }
-      ]
-    },
-    "umicore": {
-      "name": "Umicore",
-      "short_name": "優美科",
-      "ticker": "UMI.BR",
-      "holders": [
-        {
-          "holder": "Pacer Advisors, Inc.",
-          "shares": 1222,
-          "pct_held": 0.0,
-          "value": 22362
         }
       ]
     },
